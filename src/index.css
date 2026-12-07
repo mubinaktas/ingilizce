@@ -2142,7 +2142,9 @@ input[type='range'] {
    Seviyeler (A1 → C2), seviye seçici, kaynaklar
    ========================================================= */
 
-.boot { min-height: 100vh; }
+.boot { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; padding: 24px; text-align: center; color: var(--muted, #888); font-family: system-ui, sans-serif; }
+.boot p { margin: 0; font-size: 1.1rem; }
+.boot small { max-width: 280px; line-height: 1.4; }
 .boot-error { padding: 40px 24px; color: var(--muted); text-align: center; }
 
 .lvl {
