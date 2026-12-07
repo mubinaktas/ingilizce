@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { MODEL_OPTIONS, TutorError, testKey, updateAi, useAi } from '../lib/tutor';
+import { MODEL_OPTIONS, TutorError, cleanKey, testKey, updateAi, useAi } from '../lib/tutor';
 import { Icon } from './Icon';
 
 /** Ayarlar > "Yapay zeka konuşma partneri" bölümü. */
@@ -20,7 +20,7 @@ export function TutorSettings() {
 
   const saveKey = (v: string) => {
     setKeyDraft(v);
-    updateAi({ apiKey: v.trim() });
+    updateAi({ apiKey: cleanKey(v) });
     setTest({ state: 'idle' });
   };
 
@@ -77,6 +77,11 @@ export function TutorSettings() {
             </button>
           )}
         </div>
+        {ai.apiKey && (
+          <p className="small muted">
+            Kayıtlı anahtar: <code>{ai.apiKey.slice(0, 4)}…{ai.apiKey.slice(-3)}</code> · {ai.apiKey.length} karakter
+          </p>
+        )}
         {test.state === 'ok' && <p className="ok small"><Icon name="check" size={15} /> {test.msg}</p>}
         {test.state === 'err' && <p className="error small" role="alert">{test.msg}</p>}
       </div>

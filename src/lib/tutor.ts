@@ -400,9 +400,25 @@ interface ApiErrorBody {
 }
 
 function mapError(status: number, body: ApiErrorBody | null): TutorError {
+  const e = mapErrorInner(status, body);
+  const reasons = (body?.error?.details ?? []).map((d) => d.reason ?? '').filter(Boolean).join(', ');
+  const tech = [status || '', body?.error?.status ?? '', reasons].filter(Boolean).join(' · ');
+  if (tech) e.message += ` (Teknik ayrıntı: ${tech})`;
+  return e;
+}
+
+/** Kopyala-yapıştırda gelebilen boşluk, satır sonu, görünmez karakter ve tırnakları temizler. */
+export function cleanKey(k: string): string {
+  return k.replace(/[\s\u200B-\u200D\u2060\uFEFF"'`“”‘’]/g, '');
+}
+
+function mapErrorInner(status: number, body: ApiErrorBody | null): TutorError {
   const err = body?.error;
   const msg = err?.message ?? '';
   const reasons = (err?.details ?? []).map((d) => d.reason ?? '').join(' ');
+  if (/ACCESS_TOKEN_TYPE_UNSUPPORTED/.test(reasons)) {
+    return new TutorError('invalid-key', 'Google bu anahtarı kabul etmedi. Anahtarın tamamı kopyalanmamış olabilir (AI Studio\'da "Copy key" düğmesiyle kopyala) ya da anahtar silinmiş olabilir. Olmazsa AI Studio\'da yeni bir anahtar oluşturup tekrar dene.');
+  }
   if (/API_KEY_INVALID|API key not valid|API_KEY_.*EXPIRED/i.test(reasons + ' ' + msg)) {
     return new TutorError('invalid-key', 'API anahtarı geçersiz. Ayarlar > Yapay zeka bölümünde anahtarı kontrol et (başında/sonunda boşluk kalmış olabilir) ya da AI Studio\'dan yeni bir anahtar oluştur.');
   }
@@ -446,8 +462,9 @@ interface Content {
 }
 
 async function callGemini(contents: Content[], system: string, schema: object, signal?: AbortSignal, temperature = 0.6): Promise<unknown> {
-  const { apiKey, model } = getAi();
-  if (!apiKey.trim()) throw new TutorError('no-key', 'Önce Ayarlar\'dan ücretsiz bir Gemini API anahtarı eklemelisin.');
+  const { apiKey: rawKey, model } = getAi();
+  const apiKey = cleanKey(rawKey);
+  if (!apiKey) throw new TutorError('no-key', 'Önce Ayarlar\'dan ücretsiz bir Gemini API anahtarı eklemelisin.');
   if (typeof navigator !== 'undefined' && navigator.onLine === false) {
     throw new TutorError('network', 'İnternet bağlantısı yok. Yapay zeka partneri çevrimiçi çalışır.');
   }
@@ -455,7 +472,7 @@ async function callGemini(contents: Content[], system: string, schema: object, s
   try {
     res = await fetch(`${API_BASE}/${encodeURIComponent(model.trim())}:generateContent`, {
       method: 'POST',
-      headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey.trim() },
+      headers: { 'content-type': 'application/json', 'x-goog-api-key': apiKey },
       body: JSON.stringify({
         systemInstruction: { parts: [{ text: system }] },
         contents,
