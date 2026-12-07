@@ -49,7 +49,7 @@ export function TutorSettings() {
             id="ai-key"
             className="text-input"
             type={show ? 'text' : 'password'}
-            placeholder="AIza…"
+            placeholder="AQ.… veya AIza…"
             value={keyDraft}
             onChange={(e) => saveKey(e.target.value)}
             autoComplete="off"
@@ -93,7 +93,7 @@ export function TutorSettings() {
           </li>
           <li>Google hesabınla giriş yap. İlk girişte kullanım şartlarını onayla (18 yaş üstü olmalısın).</li>
           <li><strong>“Create API key”</strong> (API anahtarı oluştur) düğmesine dokun. Proje sorarsa varsayılanı seç.</li>
-          <li>Oluşan, <code>AIza</code> ile başlayan anahtarı <strong>kopyala</strong>.</li>
+          <li>Oluşan, <code>AQ.</code> (veya eski tip <code>AIza</code>) ile başlayan anahtarı <strong>kopyala</strong>.</li>
           <li>Buraya, yukarıdaki kutuya yapıştır ve <strong>“Anahtarı dene”</strong>ye dokun.</li>
         </ol>
         <p className="help">
