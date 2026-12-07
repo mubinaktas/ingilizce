@@ -45,6 +45,15 @@ export function PracticePicker() {
         <h1 className="display">Konuşma pratiği</h1>
       </header>
 
+      <button type="button" className="talk-card" onClick={() => navigate('/talk')}>
+        <span className="talk-card-icon"><Icon name="chat" size={24} /></span>
+        <span className="talk-card-main">
+          <span className="talk-card-t">Yapay zekayla sohbet et</span>
+          <span className="talk-card-s">Gerçek bir konuşma; hata ve telaffuz geri bildirimiyle.</span>
+        </span>
+        <Icon name="chevronRight" size={18} className="row-chev" />
+      </button>
+
       <div className="search">
         <Icon name="search" size={18} />
         <input
@@ -115,6 +124,8 @@ export function PracticeWord({ id, mode: initialMode }: { id: string; mode?: str
       </div>
     );
   }
+  // Örnek cümlesi olmayan kelimelerde dinle/tekrarla kelimenin kendisiyle çalışır
+  const practiceText: Word = word.exampleSentence ? word : { ...word, exampleSentence: word.word };
   const setMode = (m: Mode) => {
     stopSpeaking();
     navigate(`/practice/${encodeURIComponent(id)}/${m}`, true);
@@ -127,7 +138,7 @@ export function PracticeWord({ id, mode: initialMode }: { id: string; mode?: str
         </button>
         <div className="sub-title">
           <span className="sub-word" lang="en">{word.word}</span>
-          <span className="muted small">{posLabel(word.partOfSpeech)} · {word.definitionTr}</span>
+          <span className="muted small">{posLabel(word.partOfSpeech)}{word.definitionTr ? ` · ${word.definitionTr}` : ''}</span>
         </div>
         <SpeakButton text={word.word} label="Kelimeyi dinle" />
       </header>
@@ -145,8 +156,8 @@ export function PracticeWord({ id, mode: initialMode }: { id: string; mode?: str
       </div>
 
       <div key={mode} className="fade-in">
-        {mode === 'listen' && <ListenMode word={word} />}
-        {mode === 'repeat' && <RepeatMode word={word} />}
+        {mode === 'listen' && <ListenMode word={practiceText} />}
+        {mode === 'repeat' && <RepeatMode word={practiceText} />}
         {mode === 'write' && <WriteMode word={word} />}
       </div>
     </div>
@@ -192,9 +203,13 @@ function ListenMode({ word }: { word: Word }) {
           )}
         </blockquote>
         <figcaption>
-          <a href={word.sourceUrl} target="_blank" rel="noopener noreferrer">
-            {word.sourceName || 'Kaynak'} <Icon name="external" size={13} />
-          </a>
+          {word.sourceUrl && word.exampleSentence !== word.word ? (
+            <a href={word.sourceUrl} target="_blank" rel="noopener noreferrer">
+              {word.sourceName || 'Kaynak'}{word.sourceLicense ? ` · ${word.sourceLicense}` : ''} <Icon name="external" size={13} />
+            </a>
+          ) : (
+            <span className="muted small">Bu kelime için örnek cümle yok; kelimenin kendisiyle çalış.</span>
+          )}
         </figcaption>
       </figure>
       <p className="muted small">İpucu: Tek bir kelimeyi duymak için üzerine dokun.</p>
@@ -447,10 +462,13 @@ function WriteMode({ word }: { word: Word }) {
       <p className="prompt">
         <strong lang="en">{word.word}</strong> kelimesini kullanarak kendi hayatından bir cümle yaz.
       </p>
-      <details className="model">
-        <summary>Örnek cümleyi göster</summary>
-        <p lang="en"><Highlight text={word.exampleSentence} word={word.word} /></p>
-      </details>
+      {word.exampleSentence && (
+        <details className="model">
+          <summary>Örnek cümleyi göster</summary>
+          <p lang="en"><Highlight text={word.exampleSentence} word={word.word} /></p>
+          {word.exampleTr && <p className="example-tr">{word.exampleTr}</p>}
+        </details>
+      )}
       <textarea
         className="textarea"
         rows={4}

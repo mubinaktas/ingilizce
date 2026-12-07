@@ -4,7 +4,7 @@ import { navigate } from '../lib/router';
 import { isDue } from '../lib/srs';
 import { currentStreak, studiedOn } from '../lib/stats';
 import { actions, useApp } from '../lib/store';
-import { USING_SAMPLE, WORDS, getWord, posLabel } from '../lib/words';
+import { LEVEL_NAMES, USING_SAMPLE, getWord, posLabel, wordsForLevel } from '../lib/words';
 import { Icon } from '../components/Icon';
 
 function greeting(d = new Date()): string {
@@ -25,7 +25,10 @@ export function Home() {
   const due = Object.values(app.progress).filter((p) => isDue(p, today) && getWord(p.wordId)).length;
   const streak = currentStreak(app.activity, today);
   const studied = studiedOn(app.activity, today);
-  const unseenLeft = WORDS.filter((w) => !app.progress[w.id] && !daily.includes(w.id)).length;
+  const level = app.settings.level;
+  const levelPool = wordsForLevel(level);
+  const unseenLeft = levelPool.filter((w) => !app.progress[w.id] && !daily.includes(w.id)).length;
+  const levelLearned = levelPool.length - levelPool.filter((w) => !app.progress[w.id]).length;
   const showReminder = !studied && isPastReminder(app.settings);
   const allDone = pendingNew.length === 0 && due === 0;
 
@@ -40,6 +43,9 @@ export function Home() {
             {streak > 0 ? `${streak} günlük seri` : 'Seriyi bugün başlat'}
           </span>
           {!studied && streak > 0 && <span className="muted small">Bugün çalışırsan seri devam eder.</span>}
+          <button type="button" className="stats-link" onClick={() => navigate('/stats')}>
+            <Icon name="chart" size={16} /> İstatistik
+          </button>
         </div>
       </header>
 
@@ -85,6 +91,15 @@ export function Home() {
         </button>
       </section>
 
+      <button type="button" className="talk-card" onClick={() => navigate('/talk')}>
+        <span className="talk-card-icon"><Icon name="chat" size={24} /></span>
+        <span className="talk-card-main">
+          <span className="talk-card-t">Yapay zekayla konuş</span>
+          <span className="talk-card-s">Sesli sohbet et; hatalarını ve telaffuzunu anında düzeltsin.</span>
+        </span>
+        <Icon name="chevronRight" size={18} className="row-chev" />
+      </button>
+
       {allDone && todayWords.length > 0 && (
         <div className="done-card">
           <p className="serif-lg">Bugünün işi tamam.</p>
@@ -105,13 +120,29 @@ export function Home() {
         </div>
       )}
 
+      <button type="button" className="level-banner" onClick={() => navigate('/settings')}>
+        <span className={`lvl lvl-${level === 'all' ? 'all' : level} lvl-lg`}>{level === 'all' ? 'A1–C2' : level}</span>
+        <span className="level-banner-main">
+          <span className="level-banner-t">{level === 'all' ? 'Karışık · tüm seviyeler' : `${LEVEL_NAMES[level]} seviye`}</span>
+          <span className="level-banner-s">{levelLearned} / {levelPool.length} kelime öğrenildi</span>
+        </span>
+        <span className="level-banner-cta">Değiştir <Icon name="chevronRight" size={16} /></span>
+      </button>
+      <div className="level-progress" aria-hidden="true">
+        <div className="level-progress-fill" style={{ width: `${(levelLearned / Math.max(1, levelPool.length)) * 100}%` }} />
+      </div>
+
       <section className="section">
         <div className="section-head">
           <h2 className="section-title">Bugünün kelimeleri</h2>
           <span className="muted small">{learnedToday}/{todayWords.length}</span>
         </div>
         {todayWords.length === 0 ? (
-          <p className="muted">Tüm kelimeleri gördün. Artık sadece tekrarlarla devam edeceksin.</p>
+          <p className="muted">
+            {unseenLeft === 0
+              ? 'Bu seviyedeki tüm kelimeleri gördün. Ayarlar\'dan bir üst seviyeye geçebilir ya da tekrarlarla devam edebilirsin.'
+              : 'Bugün için yeni kelime yok.'}
+          </p>
         ) : (
           <ul className="word-list">
             {todayWords.map((w) => {
@@ -121,9 +152,9 @@ export function Home() {
                   <button type="button" className="row-link" onClick={() => navigate(`/word/${encodeURIComponent(w.id)}`)}>
                     <span className={`dot ${learned ? 'is-done' : ''}`} aria-label={learned ? 'öğrenildi' : 'yeni'} />
                     <span className="row-main">
-                      <span className="row-word" lang="en">{w.word}</span>
+                      <span className="row-word" lang="en">{w.word}{level === 'all' && <span className={`lvl lvl-${w.level} lvl-inline`}>{w.level}</span>}</span>
                       <span className="row-sub">
-                        {learned ? w.definitionTr : <em>{posLabel(w.partOfSpeech)}</em>}
+                        {learned ? w.definitionTr || w.definitionEn : <em>{posLabel(w.partOfSpeech)}</em>}
                       </span>
                     </span>
                     <Icon name="chevronRight" size={18} className="row-chev" />

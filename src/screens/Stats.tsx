@@ -3,7 +3,7 @@ import { addDays, formatShortDate, mondayIndex, SHORT_DAYS, todayStr } from '../
 import { RATINGS, RATING_LABELS, isDue, isMastered } from '../lib/srs';
 import { activityTotal, currentStreak, longestStreak } from '../lib/stats';
 import { useApp } from '../lib/store';
-import { TOPICS, WORDS, getWord, topicLabel } from '../lib/words';
+import { LEVELS, LEVEL_NAMES, TOPICS, WORDS, WORDS_BY_LEVEL, getWord, topicLabel } from '../lib/words';
 
 export function Stats() {
   const app = useApp();
@@ -45,8 +45,22 @@ export function Stats() {
   const ratingSum = RATINGS.reduce((n, r) => n + ratingTotals[r], 0);
   const recall = ratingSum ? Math.round(((ratingSum - ratingTotals.again) / ratingSum) * 100) : 0;
 
-  /* Konulara göre */
-  const topics = TOPICS.map((t) => {
+  /* Seviyelere göre */
+  const levels = LEVELS.map((l) => {
+    const all = WORDS_BY_LEVEL[l];
+    let lr = 0;
+    let ms = 0;
+    for (const w of all) {
+      const p = app.progress[w.id];
+      if (!p) continue;
+      lr++;
+      if (isMastered(p)) ms++;
+    }
+    return { l, total: all.length, learned: lr, mastered: ms };
+  });
+
+  /* Konulara göre (elle seçilmiş kelimelerin konuları) */
+  const topics = TOPICS.filter((t) => t !== 'general').map((t) => {
     const all = WORDS.filter((w) => w.topic === t);
     const l = all.filter((w) => app.progress[w.id]).length;
     return { t, total: all.length, learned: l };
@@ -157,7 +171,28 @@ export function Stats() {
       </section>
 
       <section className="section">
-        <h2 className="section-title">Konulara göre</h2>
+        <div className="section-head">
+          <h2 className="section-title">Seviyelere göre</h2>
+          <span className="muted small legend-inline"><span className="legend learned" />öğrenilen <span className="legend mastered" />kalıcı</span>
+        </div>
+        <ul className="topic-bars">
+          {levels.map((x) => (
+            <li key={x.l}>
+              <div className="tb-head">
+                <span><span className={`lvl lvl-${x.l}`}>{x.l}</span> {LEVEL_NAMES[x.l]}</span>
+                <span className="muted small">{x.learned}/{x.total}{x.mastered ? ` · ${x.mastered} kalıcı` : ''}</span>
+              </div>
+              <div className="tb-track">
+                <div className="tb-fill" style={{ width: `${(x.learned / Math.max(1, x.total)) * 100}%` }} />
+                <div className="tb-fill tb-fill-mastered" style={{ width: `${(x.mastered / Math.max(1, x.total)) * 100}%` }} />
+              </div>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {topics.length > 0 && <section className="section">
+        <h2 className="section-title">Konulara göre <span className="muted small">(seçilmiş kelimeler)</span></h2>
         <ul className="topic-bars">
           {topics.map((x) => (
             <li key={x.t}>
@@ -169,7 +204,7 @@ export function Stats() {
             </li>
           ))}
         </ul>
-      </section>
+      </section>}
     </div>
   );
 }

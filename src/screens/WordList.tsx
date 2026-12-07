@@ -7,7 +7,7 @@ import { formatShortDate, relativeDay, todayStr } from '../lib/date';
 import { goBack, navigate } from '../lib/router';
 import { type WordStatus, formatInterval, isDue, wordStatus } from '../lib/srs';
 import { useApp } from '../lib/store';
-import { TOPICS, WORDS, getWord, posLabel, topicLabel } from '../lib/words';
+import { LEVELS, LEVEL_NAMES, type LevelChoice, TOPICS, WORDS, getWord, posLabel, topicLabel } from '../lib/words';
 
 const foldTr = (s: string) => s.toLocaleLowerCase('tr').normalize('NFD').replace(/\p{M}/gu, '');
 
@@ -17,21 +17,42 @@ export function WordList() {
   const app = useApp();
   const [q, setQ] = useState('');
   const [topic, setTopic] = useState<string>('all');
+  const [level, setLevel] = useState<LevelChoice>(app.settings.level);
   const [status, setStatus] = useState<WordStatus | 'all' | 'due'>('all');
   const today = todayStr();
 
   const list = useMemo(() => {
     const f = foldTr(q.trim());
     return WORDS.filter((w) => {
+      if (level !== 'all' && w.level !== level) return false;
       if (topic !== 'all' && w.topic !== topic) return false;
       const p = app.progress[w.id];
       if (status === 'due') {
         if (!p || !isDue(p, today)) return false;
       } else if (status !== 'all' && wordStatus(p) !== status) return false;
       if (!f) return true;
-      return foldTr(w.word).includes(f) || foldTr(w.definitionTr).includes(f) || foldTr(w.definitionEn).includes(f);
-    }).sort((a, b) => a.word.localeCompare(b.word, 'en'));
-  }, [q, topic, status, app.progress, today]);
+      return foldTr(w.word).includes(f) || foldTr(w.definitionTr).includes(f) || foldTr(w.definitionEn).includes(f)
+        || !!w.variants?.some((v) => foldTr(v).includes(f));
+    }).sort((a, b) => {
+      if (f) {
+        // Arama: önce kelimenin kendisi (ya da yazım varyantı) eşleşenler
+        const score = (w: Word) => {
+          const forms = [w.word, ...(w.variants ?? [])].map(foldTr);
+          if (forms.includes(f)) return 0;
+          if (forms.some((x) => x.startsWith(f))) return 1;
+          if (forms.some((x) => x.includes(f))) return 2;
+          return foldTr(w.definitionTr).includes(f) ? 3 : 4;
+        };
+        const d = score(a) - score(b);
+        if (d) return d;
+      }
+      return a.word.localeCompare(b.word, 'en');
+    });
+  }, [q, topic, level, status, app.progress, today]);
+  const topicsHere = useMemo(
+    () => TOPICS.filter((t) => WORDS.some((w) => w.topic === t && (level === 'all' || w.level === level))),
+    [level],
+  );
 
   return (
     <div className="screen fade-in">
@@ -59,6 +80,23 @@ export function WordList() {
         />
       </div>
 
+      <div className="chips" role="group" aria-label="Seviye">
+        {(['all', ...LEVELS] as LevelChoice[]).map((l) => (
+          <button
+            key={l}
+            type="button"
+            className={`chip ${level === l ? 'is-on' : ''}`}
+            aria-pressed={level === l}
+            title={l === 'all' ? 'Tüm seviyeler' : LEVEL_NAMES[l]}
+            onClick={() => {
+              setLevel(l);
+              setTopic('all');
+            }}
+          >
+            {l === 'all' ? 'Tüm seviyeler' : l}
+          </button>
+        ))}
+      </div>
       <div className="chips" role="group" aria-label="Durum">
         {([
           ['all', 'Hepsi'],
@@ -72,16 +110,16 @@ export function WordList() {
           </button>
         ))}
       </div>
-      <div className="chips" role="group" aria-label="Konu">
+      {topicsHere.length > 1 && <div className="chips" role="group" aria-label="Konu">
         <button type="button" className={`chip ${topic === 'all' ? 'is-on' : ''}`} aria-pressed={topic === 'all'} onClick={() => setTopic('all')}>
           Tüm konular
         </button>
-        {TOPICS.map((t) => (
+        {topicsHere.map((t) => (
           <button key={t} type="button" className={`chip ${topic === t ? 'is-on' : ''}`} aria-pressed={topic === t} onClick={() => setTopic(t)}>
             {topicLabel(t)}
           </button>
         ))}
-      </div>
+      </div>}
 
       {list.length === 0 ? (
         <p className="muted pad">Sonuç yok.</p>
@@ -103,9 +141,12 @@ function WordRow({ w, status }: { w: Word; status: WordStatus }) {
       <button type="button" className="row-link" onClick={() => navigate(`/word/${encodeURIComponent(w.id)}`)}>
         <span className="row-main">
           <span className="row-word" lang="en">{w.word} <span className="row-pos">{posLabel(w.partOfSpeech)}</span></span>
-          <span className="row-sub">{w.definitionTr}</span>
+          <span className="row-sub">{w.definitionTr || <span lang="en">{w.definitionEn}</span>}</span>
         </span>
-        <span className={`status status-${status}`}>{STATUS_LABEL[status]}</span>
+        <span className="row-badges">
+          <span className={`lvl lvl-${w.level}`}>{w.level}</span>
+          <span className={`status status-${status}`}>{STATUS_LABEL[status]}</span>
+        </span>
       </button>
     </li>
   );
@@ -139,15 +180,16 @@ export function WordDetail({ id }: { id: string }) {
       </header>
 
       <article className="detail">
-        <p className="card-kicker">{topicLabel(w.topic)}</p>
+        <p className="card-kicker"><span className={`lvl lvl-${w.level}`}>{w.level}</span> {w.topic !== 'general' && topicLabel(w.topic)}</p>
         <div className="detail-head">
           <h1 className="detail-word" lang="en">{w.word}</h1>
           <SpeakButton text={w.word} label="Kelimeyi dinle" className="speak-lg" />
         </div>
         <div className="card-meta">
-          <span className="pos">{posLabel(w.partOfSpeech)}</span>
+          <span className="pos">{(w.posList ?? [w.partOfSpeech]).map(posLabel).join(' · ')}</span>
           {w.ipa && <span className="ipa" lang="en">/{w.ipa}/</span>}
         </div>
+        {w.variants && w.variants.length > 0 && <p className="muted small" lang="en">Diğer yazım: {w.variants.join(', ')}</p>}
         <div className="detail-body">
           <WordBack word={w} compact />
         </div>

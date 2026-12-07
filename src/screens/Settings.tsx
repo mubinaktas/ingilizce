@@ -1,5 +1,7 @@
 import { useRef, useState } from 'react';
 import { Icon } from '../components/Icon';
+import { LevelPicker, SourcesSection } from '../components/LevelSettings';
+import { TutorSettings } from '../components/TutorSettings';
 import { todayStr } from '../lib/date';
 import {
   isPastReminder, notificationPermission, requestNotificationPermission, showLocalNotification,
@@ -8,6 +10,7 @@ import { navigate } from '../lib/router';
 import { type Theme, exportJson, parseImport } from '../lib/storage';
 import { actions, getState, useApp } from '../lib/store';
 import { speak, ttsSupported, useVoices } from '../lib/tts';
+import { restoreTutorFromBackup } from '../lib/tutor';
 import { USING_SAMPLE, WORDS } from '../lib/words';
 
 const isIOS = () => /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
@@ -43,10 +46,12 @@ export function Settings() {
   const doImport = async (f: File | undefined) => {
     if (!f) return;
     try {
-      const next = parseImport(await f.text(), todayStr());
+      const txt = await f.text();
+      const next = parseImport(txt, todayStr());
       const n = Object.keys(next.progress).length;
       if (window.confirm(`Bu yedekte ${n} kelimelik ilerleme var. Mevcut verilerin yerine geçsin mi?`)) {
         actions.replaceAll(next);
+        restoreTutorFromBackup(txt);
         flash('Yedek geri yüklendi.');
       }
     } catch (e) {
@@ -104,16 +109,11 @@ export function Settings() {
         <button type="button" className="field field-link" onClick={() => navigate('/words')}>
           <span>
             <span className="field-label">Kelime listesi</span>
-            <span className="help">{WORDS.length} kelime{USING_SAMPLE ? ' (örnek veri)' : ''} · ara, konuya göre süz</span>
+            <span className="help">{WORDS.length} kelime{USING_SAMPLE ? ' (örnek veri)' : ''} · ara, seviyeye ya da konuya göre süz</span>
           </span>
           <Icon name="chevronRight" size={18} />
         </button>
-        <div className="field">
-          <div className="field-row">
-            <span className="field-label">Seviye</span>
-            <span className="field-value">B1</span>
-          </div>
-        </div>
+        <LevelPicker />
       </section>
 
       <section className="group">
@@ -169,6 +169,8 @@ export function Settings() {
           </>
         )}
       </section>
+
+      <TutorSettings />
 
       <section className="group">
         <h2 className="group-title">Ses</h2>
@@ -271,10 +273,12 @@ export function Settings() {
         </div>
       </section>
 
+      <SourcesSection />
+
       <p className="colophon">
-        Kelime Defteri · B1 İngilizce · Çevrimdışı çalışır
+        Kelime Defteri · A1–C2 İngilizce · Çevrimdışı çalışır
         <br />
-        Örnek cümleler kaynak sitelerinden kısa alıntılardır; telifleri sahiplerine aittir.
+        Kelime verileri CC BY-SA 4.0; ayrıntılar için yukarıdaki "Kaynaklar ve lisanslar" bölümüne bak.
       </p>
     </div>
   );

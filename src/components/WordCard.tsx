@@ -13,7 +13,10 @@ interface Props {
 export function WordFront({ word }: { word: Word }) {
   return (
     <div className="card-front-inner">
-      <div className="card-kicker">{topicLabel(word.topic)}</div>
+      <div className="card-kicker">
+        <span className={`lvl lvl-${word.level}`}>{word.level}</span>
+        {word.topic !== 'general' && <> {topicLabel(word.topic)}</>}
+      </div>
       <h2 className="card-word" lang="en">{word.word}</h2>
       <div className="card-meta">
         <span className="pos">{posLabel(word.partOfSpeech)}</span>
@@ -39,17 +42,23 @@ export function WordBack({ word, compact = false }: { word: Word; compact?: bool
           <SpeakButton text={word.word} label="Kelimeyi dinle" />
         </div>
       )}
-      <p className="meaning-tr">{word.definitionTr}</p>
-      <p className="definition-en" lang="en">{word.definitionEn}</p>
+      {word.definitionTr ? (
+        <p className="meaning-tr">{word.definitionTr}</p>
+      ) : (
+        <p className="meaning-tr muted-tr">Türkçe karşılık kaynaklarda yok</p>
+      )}
+      {word.definitionEn && <p className="definition-en" lang="en">{word.definitionEn}</p>}
+      {word.definitionEn2 && <p className="definition-en definition-en2" lang="en">{word.definitionEn2}</p>}
       {word.exampleSentence && (
         <figure className="example">
           <blockquote lang="en">
             <Highlight text={word.exampleSentence} word={word.word} />
           </blockquote>
+          {word.exampleTr && <p className="example-tr">{word.exampleTr}</p>}
           <figcaption>
             {word.sourceUrl ? (
               <a href={word.sourceUrl} target="_blank" rel="noopener noreferrer" onClick={(e) => e.stopPropagation()}>
-                {word.sourceName || 'Kaynak'} <Icon name="external" size={13} />
+                {word.sourceName || 'Kaynak'}{word.sourceLicense ? ` · ${word.sourceLicense}` : ''} <Icon name="external" size={13} />
               </a>
             ) : (
               <span>{word.sourceName}</span>

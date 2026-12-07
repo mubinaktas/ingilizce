@@ -12,6 +12,7 @@ import { PracticePicker, PracticeWord } from './screens/Practice';
 import { Review, ReviewSession } from './screens/Review';
 import { Settings } from './screens/Settings';
 import { Stats } from './screens/Stats';
+import { TutorChat, TutorHome } from './screens/Tutor';
 import { WordDetail, WordList } from './screens/WordList';
 
 /** Tema: sistem / açık / koyu — <html data-theme> ve theme-color meta etiketi. */
@@ -67,7 +68,7 @@ export default function App() {
   const section = parts[0] ?? '';
   const today = todayStr();
   const due = Object.values(app.progress).filter((p) => isDue(p, today)).length;
-  const fullscreen = section === 'learn' || (section === 'review' && parts[1] === 'session');
+  const fullscreen = section === 'learn' || (section === 'review' && parts[1] === 'session') || (section === 'talk' && parts[1] === 's');
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -83,6 +84,9 @@ export default function App() {
       break;
     case 'practice':
       screen = parts[1] ? <PracticeWord key={parts[1]} id={parts[1]} mode={parts[2]} /> : <PracticePicker />;
+      break;
+    case 'talk':
+      screen = parts[1] === 's' && parts[2] ? <TutorChat key={parts[2]} id={parts[2]} /> : <TutorHome />;
       break;
     case 'stats':
       screen = <Stats />;

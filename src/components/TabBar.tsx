@@ -2,10 +2,10 @@ import { navigate } from '../lib/router';
 import { Icon, type IconName } from './Icon';
 
 const TABS: Array<{ path: string; label: string; icon: IconName; match: string[] }> = [
-  { path: '/', label: 'Bugün', icon: 'home', match: ['', 'learn', 'word'] },
+  { path: '/', label: 'Bugün', icon: 'home', match: ['', 'learn', 'word', 'stats'] },
   { path: '/review', label: 'Tekrar', icon: 'repeat', match: ['review'] },
+  { path: '/talk', label: 'Konuş', icon: 'chat', match: ['talk'] },
   { path: '/practice', label: 'Pratik', icon: 'mic', match: ['practice'] },
-  { path: '/stats', label: 'İstatistik', icon: 'chart', match: ['stats'] },
   { path: '/settings', label: 'Ayarlar', icon: 'settings', match: ['settings', 'words'] },
 ];
 

@@ -1,0 +1,71 @@
+{
+ "builtAt": "2026-12-07",
+ "levels": {
+  "A1": {
+   "total": 1062,
+   "tr": 1039,
+   "en": 1047,
+   "ipa": 1037,
+   "ex": 1061,
+   "exTatoeba": 1044,
+   "featured": 17,
+   "syn": 590,
+   "kb": 329
+  },
+  "A2": {
+   "total": 1241,
+   "tr": 1152,
+   "en": 1225,
+   "ipa": 1179,
+   "ex": 1236,
+   "exTatoeba": 1155,
+   "featured": 81,
+   "syn": 747,
+   "kb": 392
+  },
+  "B1": {
+   "total": 2146,
+   "tr": 1902,
+   "en": 2125,
+   "ipa": 2024,
+   "ex": 2102,
+   "exTatoeba": 2001,
+   "featured": 101,
+   "syn": 1304,
+   "kb": 663
+  },
+  "B2": {
+   "total": 2416,
+   "tr": 1865,
+   "en": 2378,
+   "ipa": 2184,
+   "ex": 2162,
+   "exTatoeba": 2145,
+   "featured": 17,
+   "syn": 1308,
+   "kb": 697
+  },
+  "C1": {
+   "total": 913,
+   "tr": 543,
+   "en": 883,
+   "ipa": 733,
+   "ex": 639,
+   "exTatoeba": 638,
+   "featured": 1,
+   "syn": 485,
+   "kb": 233
+  },
+  "C2": {
+   "total": 873,
+   "tr": 424,
+   "en": 817,
+   "ipa": 675,
+   "ex": 395,
+   "exTatoeba": 395,
+   "featured": 0,
+   "syn": 380,
+   "kb": 198
+  }
+ }
+}

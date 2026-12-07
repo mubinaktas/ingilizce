@@ -1,4 +1,4 @@
-import type { Rating, UserWordProgress } from '../types';
+import type { Level, Rating, UserWordProgress } from '../types';
 
 /** Tek, sürümlü localStorage anahtarı. */
 export const STORAGE_KEY = 'kelime-defteri';
@@ -9,6 +9,7 @@ export type Accent = 'en-US' | 'en-GB';
 
 export interface Settings {
   dailyCount: number; // 3–20
+  level: Level | 'all'; // günlük yeni kelimelerin seviyesi; 'all' = karışık
   reminderEnabled: boolean;
   reminderTime: string; // HH:MM
   voiceURI: string | null;
@@ -51,6 +52,7 @@ export interface AppState {
 
 export const DEFAULT_SETTINGS: Settings = {
   dailyCount: 8,
+  level: 'B1',
   reminderEnabled: true,
   reminderTime: '20:00',
   voiceURI: null,
@@ -94,6 +96,7 @@ export function migrate(raw: unknown, today: string): AppState {
   const settings: Settings = { ...DEFAULT_SETTINGS, ...(isObj(raw.settings) ? (raw.settings as Partial<Settings>) : {}) };
   settings.dailyCount = Math.min(20, Math.max(3, Math.round(Number(settings.dailyCount) || 8)));
   if (![0.7, 0.85, 1].includes(settings.rate)) settings.rate = 1;
+  if (!['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'all'].includes(settings.level)) settings.level = 'B1';
   if (!['system', 'light', 'dark'].includes(settings.theme)) settings.theme = 'system';
   if (!['en-US', 'en-GB'].includes(settings.accent)) settings.accent = 'en-GB';
   if (!/^\d{2}:\d{2}$/.test(settings.reminderTime)) settings.reminderTime = '20:00';
@@ -173,10 +176,18 @@ export interface ExportFile {
   app: 'kelime-defteri';
   exportedAt: string;
   state: AppState;
+  /** Yapay zeka konuşma geçmişi (ayrı anahtarda tutulur; API anahtarı ASLA eklenmez). */
+  tutorSessions?: unknown;
 }
 
 export function exportJson(s: AppState): string {
   const file: ExportFile = { app: 'kelime-defteri', exportedAt: new Date().toISOString(), state: s };
+  try {
+    const t = JSON.parse(localStorage.getItem('kelime-defteri-konusma') || 'null');
+    if (Array.isArray(t) && t.length) file.tutorSessions = t;
+  } catch {
+    /* yok say */
+  }
   return JSON.stringify(file, null, 2);
 }
 

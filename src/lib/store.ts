@@ -44,12 +44,12 @@ export function useApp(): AppState {
 export function ensureDaily(s: AppState, today: string): AppState {
   const target = s.settings.dailyCount + (s.daily?.date === today ? s.daily.extra : 0);
   if (!s.daily || s.daily.date !== today) {
-    const ids = pickWords(WORDS, s.progress, new Set(), s.settings.dailyCount, today);
+    const ids = pickWords(WORDS, s.progress, new Set(), s.settings.dailyCount, today, s.settings.level);
     return { ...s, daily: { date: today, wordIds: ids, extra: 0 } };
   }
   const ids = s.daily.wordIds.filter((id) => WORD_MAP.has(id) || s.progress[id]);
   if (ids.length < target) {
-    const add = pickWords(WORDS, s.progress, new Set(ids), target - ids.length, `${today}:${ids.length}`);
+    const add = pickWords(WORDS, s.progress, new Set(ids), target - ids.length, `${today}:${ids.length}`, s.settings.level);
     ids.push(...add);
   } else if (ids.length > target) {
     for (let i = ids.length - 1; i >= 0 && ids.length > target; i--) {
@@ -94,13 +94,21 @@ export const actions = {
     set((s) => {
       const base = ensureDaily(s, today);
       const d = base.daily!;
-      const add = pickWords(WORDS, base.progress, new Set(d.wordIds), n, `${today}:more:${d.extra}`);
+      const add = pickWords(WORDS, base.progress, new Set(d.wordIds), n, `${today}:more:${d.extra}`, base.settings.level);
       return { ...base, daily: { ...d, wordIds: [...d.wordIds, ...add], extra: d.extra + add.length } };
     });
   },
 
   updateSettings(patch: Partial<Settings>) {
-    set((s) => ensureDaily({ ...s, settings: { ...s.settings, ...patch } }, todayStr()));
+    const today = todayStr();
+    set((s) => {
+      let next: AppState = { ...s, settings: { ...s.settings, ...patch } };
+      // Seviye değişti: bugünün henüz çalışılmamış kelimelerini yeni seviyeden yeniden seç
+      if (patch.level && patch.level !== s.settings.level && s.daily?.date === today) {
+        next = { ...next, daily: { ...s.daily, wordIds: s.daily.wordIds.filter((id) => s.progress[id]) } };
+      }
+      return ensureDaily(next, today);
+    });
   },
 
   addSentence(wordId: string, text: string) {

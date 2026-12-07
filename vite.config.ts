@@ -5,6 +5,8 @@ import { VitePWA } from 'vite-plugin-pwa';
 // GitHub Pages: https://mubinaktas.github.io/ingilizce/
 export default defineConfig({
   base: '/ingilizce/',
+  // Seviye dosyaları (src/data/levels/*.json) ayrı parçalar; en büyüğü ~700 kB (gzip ~270 kB).
+  build: { chunkSizeWarningLimit: 1024 },
   plugins: [
     react(),
     VitePWA({
@@ -15,7 +17,7 @@ export default defineConfig({
         id: '/ingilizce/',
         name: 'Kelime Defteri',
         short_name: 'Kelime',
-        description: 'B1 seviyesi için günlük İngilizce kelime, aralıklı tekrar ve konuşma pratiği.',
+        description: 'A1–C2 seviyelerinde günlük İngilizce kelime, aralıklı tekrar ve konuşma pratiği.',
         lang: 'tr',
         dir: 'ltr',
         start_url: '/ingilizce/',
