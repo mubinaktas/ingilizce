@@ -1,0 +1,1138 @@
+[
+  {
+    "id": "affect",
+    "word": "affect",
+    "partOfSpeech": "verb",
+    "definitionEn": "to change or influence something or someone",
+    "definitionTr": "etkilemek",
+    "exampleSentence": "Countless things affect the health of our environment.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/plastic-recycling/1615769.html",
+    "ipa": "əˈfekt",
+    "synonyms": [
+      "influence",
+      "change"
+    ],
+    "antonyms": [],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "climate",
+    "word": "climate",
+    "partOfSpeech": "noun",
+    "definitionEn": "the usual weather conditions in a place over a long time",
+    "definitionTr": "iklim",
+    "exampleSentence": "And they say more is needed to be done to fight climate change.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/scientists-floods-wildfires-are-signs-of-global-warming/5971678.html",
+    "ipa": "ˈklaɪmət",
+    "synonyms": [
+      "weather"
+    ],
+    "antonyms": [],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "damage",
+    "word": "damage",
+    "partOfSpeech": "verb",
+    "definitionEn": "to harm or break something so that it does not work or look as good",
+    "definitionTr": "zarar vermek, hasar vermek",
+    "exampleSentence": "In Brazil, for example, flooding killed at least 100 people and damaged the southern city of Porto Alegre.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/extreme-weather-seems-nearly-everywhere/7605052.html",
+    "ipa": "ˈdæmɪdʒ",
+    "synonyms": [
+      "harm",
+      "hurt",
+      "ruin"
+    ],
+    "antonyms": [
+      "repair",
+      "fix"
+    ],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "destroy",
+    "word": "destroy",
+    "partOfSpeech": "verb",
+    "definitionEn": "to damage something so badly that it no longer exists or works",
+    "definitionTr": "yok etmek, tahrip etmek",
+    "exampleSentence": "When we are done drinking, machines destroy the bottles and make them into new bottles.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/plastic-recycling/1615769.html",
+    "ipa": "dɪˈstrɔɪ",
+    "synonyms": [
+      "ruin",
+      "wreck",
+      "demolish"
+    ],
+    "antonyms": [
+      "build",
+      "create"
+    ],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "disaster",
+    "word": "disaster",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sudden event, like a flood or fire, that causes great damage or loss of life",
+    "definitionTr": "felaket, afet",
+    "exampleSentence": "If this record pace of warming continues, 2024 will likely be a record year of climate disasters and human suffering.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/extreme-weather-seems-nearly-everywhere/7605052.html",
+    "ipa": "dɪˈzɑːstə",
+    "synonyms": [
+      "catastrophe",
+      "tragedy"
+    ],
+    "antonyms": [
+      "success"
+    ],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "energy",
+    "word": "energy",
+    "partOfSpeech": "noun",
+    "definitionEn": "power from fuel, electricity, the sun, etc. that is used to make machines work or give heat",
+    "definitionTr": "enerji",
+    "exampleSentence": "These non-renewable fuels, which include coal, oil, and natural gas, supply about 80 percent of the world’s energy.",
+    "sourceName": "National Geographic",
+    "sourceUrl": "https://www.nationalgeographic.com/environment/article/fossil-fuels",
+    "ipa": "ˈenədʒi",
+    "synonyms": [
+      "power"
+    ],
+    "antonyms": [],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "extinct",
+    "word": "extinct",
+    "partOfSpeech": "adjective",
+    "definitionEn": "no longer existing, because all animals or plants of that type have died",
+    "definitionTr": "nesli tükenmiş",
+    "exampleSentence": "about one in five of 1,200 species watched by the U.N. are at risk of becoming extinct, or completely disappearing.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/un-says-one-fifth-of-migrating-animals-at-risk-of-extinction/7485639.html",
+    "ipa": "ɪkˈstɪŋkt",
+    "synonyms": [
+      "vanished",
+      "dead"
+    ],
+    "antonyms": [
+      "living",
+      "existing"
+    ],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "flood",
+    "word": "flood",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large amount of water that covers an area that is usually dry",
+    "definitionTr": "sel, su baskını",
+    "exampleSentence": "Massive flooding killed at least 195 people in northern Europe last week.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/scientists-floods-wildfires-are-signs-of-global-warming/5971678.html",
+    "ipa": "flʌd",
+    "synonyms": [
+      "deluge"
+    ],
+    "antonyms": [
+      "drought"
+    ],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "global",
+    "word": "global",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the whole world",
+    "definitionTr": "küresel, dünya çapında",
+    "exampleSentence": "These extreme weather events, scientists warn, are clear signs of global warming.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/scientists-floods-wildfires-are-signs-of-global-warming/5971678.html",
+    "ipa": "ˈɡləʊbl",
+    "synonyms": [
+      "worldwide",
+      "international"
+    ],
+    "antonyms": [
+      "local"
+    ],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "harm",
+    "word": "harm",
+    "partOfSpeech": "verb",
+    "definitionEn": "to hurt or damage someone or something",
+    "definitionTr": "zarar vermek",
+    "exampleSentence": "What we take from nature may not harm it as much as what we add to it.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/plastic-recycling/1615769.html",
+    "ipa": "hɑːm",
+    "synonyms": [
+      "hurt",
+      "damage",
+      "injure"
+    ],
+    "antonyms": [
+      "help",
+      "protect"
+    ],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "natural",
+    "word": "natural",
+    "partOfSpeech": "adjective",
+    "definitionEn": "made by nature, not by people or machines",
+    "definitionTr": "doğal",
+    "exampleSentence": "Walking releases natural painkilling chemicals in the body.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/health-lifestyle-walking/3873042.html",
+    "ipa": "ˈnætʃrəl",
+    "synonyms": [
+      "organic"
+    ],
+    "antonyms": [
+      "artificial",
+      "man-made"
+    ],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "pollution",
+    "word": "pollution",
+    "partOfSpeech": "noun",
+    "definitionEn": "harmful substances that make air, water or land dirty",
+    "definitionTr": "kirlilik",
+    "exampleSentence": "The threats the animals face include habitat loss, illegal hunting and fishing, pollution and climate change.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/un-says-one-fifth-of-migrating-animals-at-risk-of-extinction/7485639.html",
+    "ipa": "pəˈluːʃn",
+    "synonyms": [
+      "contamination"
+    ],
+    "antonyms": [],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "protect",
+    "word": "protect",
+    "partOfSpeech": "verb",
+    "definitionEn": "to keep someone or something safe from harm or damage",
+    "definitionTr": "korumak",
+    "exampleSentence": "Bret Bolin is with the Anacostia Watershed Society, a group that is working to protect the river.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/plastic-recycling/1615769.html",
+    "ipa": "prəˈtekt",
+    "synonyms": [
+      "defend",
+      "guard",
+      "save"
+    ],
+    "antonyms": [
+      "harm",
+      "attack"
+    ],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "recycle",
+    "word": "recycle",
+    "partOfSpeech": "verb",
+    "definitionEn": "to treat used things like paper, glass or plastic so they can be used again",
+    "definitionTr": "geri dönüştürmek",
+    "exampleSentence": "The recycle bin in the home or office is often the last stop for empty containers.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/plastic-recycling/1615769.html",
+    "ipa": "ˌriːˈsaɪkl",
+    "synonyms": [
+      "reuse",
+      "reprocess"
+    ],
+    "antonyms": [
+      "throw away"
+    ],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "resource",
+    "word": "resource",
+    "partOfSpeech": "noun",
+    "definitionEn": "something useful, such as water, oil or money, that people can use",
+    "definitionTr": "kaynak",
+    "exampleSentence": "Undersea methane hydrates, for example, where gas is trapped in frozen water, are being eyed as a potential gas resource.",
+    "sourceName": "National Geographic",
+    "sourceUrl": "https://www.nationalgeographic.com/environment/article/fossil-fuels",
+    "ipa": "rɪˈzɔːs",
+    "synonyms": [
+      "supply",
+      "source",
+      "reserve"
+    ],
+    "antonyms": [],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "shortage",
+    "word": "shortage",
+    "partOfSpeech": "noun",
+    "definitionEn": "a situation in which there is not enough of something that people need",
+    "definitionTr": "kıtlık, eksiklik",
+    "exampleSentence": "A new report says one-third of all people in the world face some form of water shortage.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/a-23-2006-08-21-voa3-83129897/126167.html",
+    "ipa": "ˈʃɔːtɪdʒ",
+    "synonyms": [
+      "lack",
+      "scarcity"
+    ],
+    "antonyms": [
+      "surplus",
+      "abundance"
+    ],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "species",
+    "word": "species",
+    "partOfSpeech": "noun",
+    "definitionEn": "a group of animals or plants of the same type that can breed together",
+    "definitionTr": "tür (canlı türü)",
+    "exampleSentence": "The U.N. report says about 44 percent of migratory species around the world are decreasing in population.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/un-says-one-fifth-of-migrating-animals-at-risk-of-extinction/7485639.html",
+    "ipa": "ˈspiːʃiːz",
+    "synonyms": [
+      "kind",
+      "type"
+    ],
+    "antonyms": [],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "temperature",
+    "word": "temperature",
+    "partOfSpeech": "noun",
+    "definitionEn": "how hot or cold something is",
+    "definitionTr": "sıcaklık",
+    "exampleSentence": "The average global temperature of 15 degrees Celsius in April beat the old record from 2016 by 0.14 degrees Celsius.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/extreme-weather-seems-nearly-everywhere/7605052.html",
+    "ipa": "ˈtemprətʃə",
+    "synonyms": [
+      "heat"
+    ],
+    "antonyms": [],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "waste",
+    "word": "waste",
+    "partOfSpeech": "noun",
+    "definitionEn": "things or material that are no longer wanted or useful and are thrown away",
+    "definitionTr": "atık, çöp",
+    "exampleSentence": "Last week, the commission proposed a 10-year plan to cut by 55 percent the release of waste gases that cause global warming.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/scientists-floods-wildfires-are-signs-of-global-warming/5971678.html",
+    "ipa": "weɪst",
+    "synonyms": [
+      "rubbish",
+      "garbage",
+      "trash"
+    ],
+    "antonyms": [],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "wildlife",
+    "word": "wildlife",
+    "partOfSpeech": "noun",
+    "definitionEn": "animals and plants that live in natural conditions",
+    "definitionTr": "yaban hayatı",
+    "exampleSentence": "The list identifies wildlife across the world currently facing threats.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/un-says-one-fifth-of-migrating-animals-at-risk-of-extinction/7485639.html",
+    "ipa": "ˈwaɪldlaɪf",
+    "synonyms": [
+      "nature",
+      "animals"
+    ],
+    "antonyms": [],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "access",
+    "word": "access",
+    "partOfSpeech": "noun",
+    "definitionEn": "the right or chance to use or get something",
+    "definitionTr": "erişim, ulaşım imkânı",
+    "exampleSentence": "The answers to these big questions -- like access to clean water -- is in the humanities.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/engineering-students-stem/1846004.html",
+    "ipa": "ˈækses",
+    "synonyms": [
+      "entry",
+      "availability"
+    ],
+    "antonyms": [],
+    "topic": "technology",
+    "level": "B1"
+  },
+  {
+    "id": "battery",
+    "word": "battery",
+    "partOfSpeech": "noun",
+    "definitionEn": "a small object that stores and gives electric power to a device",
+    "definitionTr": "pil, batarya",
+    "exampleSentence": "One of the most important elements affecting smartphone life is the battery.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/tech-tip-how-to-make-your-smartphone-last-longer/7765975.html",
+    "ipa": "ˈbætri",
+    "synonyms": [
+      "cell"
+    ],
+    "antonyms": [],
+    "topic": "technology",
+    "level": "B1"
+  },
+  {
+    "id": "connect",
+    "word": "connect",
+    "partOfSpeech": "verb",
+    "definitionEn": "to join a device to a network or to another device",
+    "definitionTr": "bağlamak, bağlanmak",
+    "exampleSentence": "Apple, however, advises iPhone users to leave these on because they use very little power when not connected.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/tech-tip-how-to-make-your-smartphone-last-longer/7765975.html",
+    "ipa": "kəˈnekt",
+    "synonyms": [
+      "link",
+      "join",
+      "attach"
+    ],
+    "antonyms": [
+      "disconnect"
+    ],
+    "topic": "technology",
+    "level": "B1"
+  },
+  {
+    "id": "data",
+    "word": "data",
+    "partOfSpeech": "noun",
+    "definitionEn": "facts or information, especially information stored and used by a computer",
+    "definitionTr": "veri",
+    "exampleSentence": "The company says it uses the data to train its machine learning systems.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/tech-tip-how-to-keep-your-chatbot-activity-more-private/7751341.html",
+    "ipa": "ˈdeɪtə",
+    "synonyms": [
+      "information",
+      "facts"
+    ],
+    "antonyms": [],
+    "topic": "technology",
+    "level": "B1"
+  },
+  {
+    "id": "device",
+    "word": "device",
+    "partOfSpeech": "noun",
+    "definitionEn": "a machine or tool made for a special purpose, like a phone or tablet",
+    "definitionTr": "cihaz, aygıt",
+    "exampleSentence": "The device measures use in the last 24 hours and last seven days.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/apps-battery-use/3283650.html",
+    "ipa": "dɪˈvaɪs",
+    "synonyms": [
+      "gadget",
+      "machine",
+      "tool"
+    ],
+    "antonyms": [],
+    "topic": "technology",
+    "level": "B1"
+  },
+  {
+    "id": "download",
+    "word": "download",
+    "partOfSpeech": "verb",
+    "definitionEn": "to copy files or programs from the internet to your computer or phone",
+    "definitionTr": "indirmek",
+    "exampleSentence": "Experts suggest downloading the latest operating system updates often.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/tech-tip-how-to-make-your-smartphone-last-longer/7765975.html",
+    "ipa": "ˌdaʊnˈləʊd",
+    "synonyms": [
+      "install"
+    ],
+    "antonyms": [
+      "upload"
+    ],
+    "topic": "technology",
+    "level": "B1"
+  },
+  {
+    "id": "engineer",
+    "word": "engineer",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who designs and builds machines, systems, roads or bridges",
+    "definitionTr": "mühendis",
+    "exampleSentence": "Engineers can make it easier to use energy from the sun, or find new sources of energy.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/engineering-students-stem/1846004.html",
+    "ipa": "ˌendʒɪˈnɪə",
+    "synonyms": [
+      "designer",
+      "technician"
+    ],
+    "antonyms": [],
+    "topic": "technology",
+    "level": "B1"
+  },
+  {
+    "id": "equipment",
+    "word": "equipment",
+    "partOfSpeech": "noun",
+    "definitionEn": "the tools and machines you need for a particular activity",
+    "definitionTr": "ekipman, donanım, teçhizat",
+    "exampleSentence": "Walking requires no special skills or equipment.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/health-lifestyle-walking/3873042.html",
+    "ipa": "ɪˈkwɪpmənt",
+    "synonyms": [
+      "gear",
+      "tools",
+      "kit"
+    ],
+    "antonyms": [],
+    "topic": "technology",
+    "level": "B1"
+  },
+  {
+    "id": "invent",
+    "word": "invent",
+    "partOfSpeech": "verb",
+    "definitionEn": "to create or design something that has never existed before",
+    "definitionTr": "icat etmek",
+    "exampleSentence": "Some students have invented ways to help older adults suffering from memory loss.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/engineering-students-stem/1846004.html",
+    "ipa": "ɪnˈvent",
+    "synonyms": [
+      "create",
+      "develop",
+      "design"
+    ],
+    "antonyms": [
+      "copy"
+    ],
+    "topic": "technology",
+    "level": "B1"
+  },
+  {
+    "id": "privacy",
+    "word": "privacy",
+    "partOfSpeech": "noun",
+    "definitionEn": "the right to keep your personal life and information secret from others",
+    "definitionTr": "gizlilik, mahremiyet",
+    "exampleSentence": "But the Associated Press is offering the following advice for users who want to increase their privacy protections.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/tech-tip-how-to-keep-your-chatbot-activity-more-private/7751341.html",
+    "ipa": "ˈprɪvəsi",
+    "synonyms": [
+      "secrecy",
+      "confidentiality"
+    ],
+    "antonyms": [
+      "publicity"
+    ],
+    "topic": "technology",
+    "level": "B1"
+  },
+  {
+    "id": "research",
+    "word": "research",
+    "partOfSpeech": "noun",
+    "definitionEn": "careful study of a subject to discover new facts",
+    "definitionTr": "araştırma",
+    "exampleSentence": "He said that the research ruled out that gravity pushes antihydrogen away from the center of the Earth.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/experiment-shows-gravity-affects-antimatter-and-matter-the-same-way/7298087.html",
+    "ipa": "rɪˈsɜːtʃ",
+    "synonyms": [
+      "study",
+      "investigation"
+    ],
+    "antonyms": [],
+    "topic": "science",
+    "level": "B1"
+  },
+  {
+    "id": "software",
+    "word": "software",
+    "partOfSpeech": "noun",
+    "definitionEn": "programs that make a computer or phone do different jobs",
+    "definitionTr": "yazılım",
+    "exampleSentence": "Software is another important part in extending a phone's lifespan.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/tech-tip-how-to-make-your-smartphone-last-longer/7765975.html",
+    "ipa": "ˈsɒftweə",
+    "synonyms": [
+      "program",
+      "application"
+    ],
+    "antonyms": [
+      "hardware"
+    ],
+    "topic": "technology",
+    "level": "B1"
+  },
+  {
+    "id": "update",
+    "word": "update",
+    "partOfSpeech": "noun",
+    "definitionEn": "a newer version of software with improvements or fixes",
+    "definitionTr": "güncelleme",
+    "exampleSentence": "Even if you did not add new apps to your phone, an app update alone can use lots of battery power.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/apps-battery-use/3283650.html",
+    "ipa": "ˈʌpdeɪt",
+    "synonyms": [
+      "upgrade"
+    ],
+    "antonyms": [],
+    "topic": "technology",
+    "level": "B1"
+  },
+  {
+    "id": "scientist",
+    "word": "scientist",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who studies science or works in science",
+    "definitionTr": "bilim insanı",
+    "exampleSentence": "Some scientists have been saying that, when the world is warmer, it is likely to have more extreme weather.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/extreme-weather-seems-nearly-everywhere/7605052.html",
+    "ipa": "ˈsaɪəntɪst",
+    "synonyms": [
+      "researcher"
+    ],
+    "antonyms": [],
+    "topic": "science",
+    "level": "B1"
+  },
+  {
+    "id": "experiment",
+    "word": "experiment",
+    "partOfSpeech": "noun",
+    "definitionEn": "a scientific test done to find out or prove something",
+    "definitionTr": "deney",
+    "exampleSentence": "Scientists at CERN first produced antimatter in 1996 in an experiment that created antihydrogen.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/experiment-shows-gravity-affects-antimatter-and-matter-the-same-way/7298087.html",
+    "ipa": "ɪkˈsperɪmənt",
+    "synonyms": [
+      "test",
+      "trial"
+    ],
+    "antonyms": [],
+    "topic": "science",
+    "level": "B1"
+  },
+  {
+    "id": "discover",
+    "word": "discover",
+    "partOfSpeech": "verb",
+    "definitionEn": "to find or learn about something for the first time",
+    "definitionTr": "keşfetmek",
+    "exampleSentence": "Muons were discovered during an experiment in 1936.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/scientists-excited-by-potential-new-force-of-nature/5850133.html",
+    "ipa": "dɪˈskʌvə",
+    "synonyms": [
+      "find",
+      "uncover",
+      "detect"
+    ],
+    "antonyms": [
+      "hide",
+      "lose"
+    ],
+    "topic": "science",
+    "level": "B1"
+  },
+  {
+    "id": "measure",
+    "word": "measure",
+    "partOfSpeech": "verb",
+    "definitionEn": "to find the size, amount or degree of something",
+    "definitionTr": "ölçmek",
+    "exampleSentence": "The device measures use in the last 24 hours and last seven days.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/apps-battery-use/3283650.html",
+    "ipa": "ˈmeʒə",
+    "synonyms": [
+      "calculate",
+      "assess"
+    ],
+    "antonyms": [],
+    "topic": "science",
+    "level": "B1"
+  },
+  {
+    "id": "method",
+    "word": "method",
+    "partOfSpeech": "noun",
+    "definitionEn": "a particular way of doing something",
+    "definitionTr": "yöntem, metot",
+    "exampleSentence": "They say using the method could delay other ways to re-start breathing in the victim.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/learning-first-aid-what-to-do-until-you-find-medical-help/1499948.html",
+    "ipa": "ˈmeθəd",
+    "synonyms": [
+      "way",
+      "technique",
+      "approach"
+    ],
+    "antonyms": [],
+    "topic": "science",
+    "level": "B1"
+  },
+  {
+    "id": "theory",
+    "word": "theory",
+    "partOfSpeech": "noun",
+    "definitionEn": "an idea or set of ideas that tries to explain something",
+    "definitionTr": "teori, kuram",
+    "exampleSentence": "This theory proposed that gravity is caused by a curving of space and time.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/experiment-shows-gravity-affects-antimatter-and-matter-the-same-way/7298087.html",
+    "ipa": "ˈθɪəri",
+    "synonyms": [
+      "idea",
+      "hypothesis"
+    ],
+    "antonyms": [
+      "practice",
+      "fact"
+    ],
+    "topic": "science",
+    "level": "B1"
+  },
+  {
+    "id": "result",
+    "word": "result",
+    "partOfSpeech": "noun",
+    "definitionEn": "the information or answer you get from a test, study or experiment",
+    "definitionTr": "sonuç",
+    "exampleSentence": "The scientists said their result demonstrates that gravity causes antimatter to fall toward the center of the Earth.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/experiment-shows-gravity-affects-antimatter-and-matter-the-same-way/7298087.html",
+    "ipa": "rɪˈzʌlt",
+    "synonyms": [
+      "outcome",
+      "finding"
+    ],
+    "antonyms": [
+      "cause"
+    ],
+    "topic": "science",
+    "level": "B1"
+  },
+  {
+    "id": "symptom",
+    "word": "symptom",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sign of an illness, such as a pain or a high temperature",
+    "definitionTr": "belirti, semptom",
+    "exampleSentence": "Symptoms include a characteristic rash across the body, headaches, runny nose, and coughing.",
+    "sourceName": "Science News Explores",
+    "sourceUrl": "https://www.snexplores.org/article/lets-learn-about-vaccines",
+    "ipa": "ˈsɪmptəm",
+    "synonyms": [
+      "sign",
+      "indication"
+    ],
+    "antonyms": [],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "treatment",
+    "word": "treatment",
+    "partOfSpeech": "noun",
+    "definitionEn": "medical care given to a sick or injured person",
+    "definitionTr": "tedavi",
+    "exampleSentence": "Vaccines are safe and life-saving medical treatments.",
+    "sourceName": "Science News Explores",
+    "sourceUrl": "https://www.snexplores.org/article/lets-learn-about-vaccines",
+    "ipa": "ˈtriːtmənt",
+    "synonyms": [
+      "therapy",
+      "care",
+      "cure"
+    ],
+    "antonyms": [],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "recover",
+    "word": "recover",
+    "partOfSpeech": "verb",
+    "definitionEn": "to become healthy again after an illness or injury",
+    "definitionTr": "iyileşmek",
+    "exampleSentence": "The woman fully recovered and left the hospital two days later.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/a-23-a-2001-10-03-2-1-83032542/118961.html",
+    "ipa": "rɪˈkʌvə",
+    "synonyms": [
+      "heal",
+      "get better"
+    ],
+    "antonyms": [
+      "worsen"
+    ],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "disease",
+    "word": "disease",
+    "partOfSpeech": "noun",
+    "definitionEn": "an illness that affects people, animals or plants",
+    "definitionTr": "hastalık",
+    "exampleSentence": "Vaccines help protect people from disease by training the body’s immune system to fight off harmful pathogens.",
+    "sourceName": "Science News Explores",
+    "sourceUrl": "https://www.snexplores.org/article/lets-learn-about-vaccines",
+    "ipa": "dɪˈziːz",
+    "synonyms": [
+      "illness",
+      "sickness"
+    ],
+    "antonyms": [
+      "health"
+    ],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "illness",
+    "word": "illness",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being sick, or a particular disease",
+    "definitionTr": "hastalık, rahatsızlık",
+    "exampleSentence": "Such horrible illnesses included measles, polio and smallpox.",
+    "sourceName": "Science News Explores",
+    "sourceUrl": "https://www.snexplores.org/article/lets-learn-about-vaccines",
+    "ipa": "ˈɪlnəs",
+    "synonyms": [
+      "sickness",
+      "disease"
+    ],
+    "antonyms": [
+      "health"
+    ],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "injury",
+    "word": "injury",
+    "partOfSpeech": "noun",
+    "definitionEn": "physical harm or damage to the body",
+    "definitionTr": "yaralanma, sakatlık",
+    "exampleSentence": "Swimming also presents less risk of muscle and joint injury because of the body's weightlessness in water.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/physical-exercise-lowers-risk-of-some-diseases/1352150.html",
+    "ipa": "ˈɪndʒəri",
+    "synonyms": [
+      "wound",
+      "harm",
+      "damage"
+    ],
+    "antonyms": [],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "prevent",
+    "word": "prevent",
+    "partOfSpeech": "verb",
+    "definitionEn": "to stop something from happening",
+    "definitionTr": "önlemek, engellemek",
+    "exampleSentence": "The Tufts study says public health policies targeting unhealthy eating may help prevent some deaths.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/4313210.html",
+    "ipa": "prɪˈvent",
+    "synonyms": [
+      "stop",
+      "avoid",
+      "block"
+    ],
+    "antonyms": [
+      "allow",
+      "cause"
+    ],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "pressure",
+    "word": "pressure",
+    "partOfSpeech": "noun",
+    "definitionEn": "the force of blood pushing against the walls of the blood vessels (blood pressure); a pushing force",
+    "definitionTr": "basınç, tansiyon",
+    "exampleSentence": "And, Mueller explains, a high intake of sodium, or salt, can increase blood pressure.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/4313210.html",
+    "ipa": "ˈpreʃə",
+    "synonyms": [
+      "force"
+    ],
+    "antonyms": [],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "diet",
+    "word": "diet",
+    "partOfSpeech": "noun",
+    "definitionEn": "the kind of food that a person usually eats",
+    "definitionTr": "beslenme düzeni, diyet",
+    "exampleSentence": "The Lancet Global Health medical journal has published findings on whose diets are the best.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/4313210.html",
+    "ipa": "ˈdaɪət",
+    "synonyms": [
+      "food",
+      "nutrition"
+    ],
+    "antonyms": [],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "exercise",
+    "word": "exercise",
+    "partOfSpeech": "noun",
+    "definitionEn": "physical activity that you do to stay healthy and strong",
+    "definitionTr": "egzersiz, idman",
+    "exampleSentence": "Walking is a great exercise for beginners.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/health-lifestyle-walking/3873042.html",
+    "ipa": "ˈeksəsaɪz",
+    "synonyms": [
+      "workout",
+      "training",
+      "activity"
+    ],
+    "antonyms": [],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "mental",
+    "word": "mental",
+    "partOfSpeech": "adjective",
+    "definitionEn": "relating to the mind or how a person thinks and feels",
+    "definitionTr": "zihinsel, ruhsal",
+    "exampleSentence": "Mental changes are also warning signs.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/a-23-2006-10-04-voa3-83128522/125684.html",
+    "ipa": "ˈmentl",
+    "synonyms": [
+      "psychological"
+    ],
+    "antonyms": [
+      "physical"
+    ],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "patient",
+    "word": "patient",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who is receiving medical care",
+    "definitionTr": "hasta",
+    "exampleSentence": "That helps shield those who can’t get vaccinated, such as babies and cancer patients, from infection.",
+    "sourceName": "Science News Explores",
+    "sourceUrl": "https://www.snexplores.org/article/lets-learn-about-vaccines",
+    "ipa": "ˈpeɪʃnt",
+    "synonyms": [],
+    "antonyms": [
+      "doctor"
+    ],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "surgery",
+    "word": "surgery",
+    "partOfSpeech": "noun",
+    "definitionEn": "medical treatment in which a doctor cuts open the body to repair or remove something",
+    "definitionTr": "ameliyat, cerrahi",
+    "exampleSentence": "This kind of operation is known as robotic surgery.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/a-23-a-2001-10-03-2-1-83032542/118961.html",
+    "ipa": "ˈsɜːdʒəri",
+    "synonyms": [
+      "operation"
+    ],
+    "antonyms": [],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "medicine",
+    "word": "medicine",
+    "partOfSpeech": "noun",
+    "definitionEn": "a substance you take to treat or prevent an illness",
+    "definitionTr": "ilaç",
+    "exampleSentence": "Medicines frequently work by latching onto proteins.",
+    "sourceName": "Science News Explores",
+    "sourceUrl": "https://www.snexplores.org/article/lets-learn-about-vaccines",
+    "ipa": "ˈmedsn",
+    "synonyms": [
+      "drug",
+      "medication"
+    ],
+    "antonyms": [],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "infection",
+    "word": "infection",
+    "partOfSpeech": "noun",
+    "definitionEn": "an illness caused by bacteria or a virus entering the body",
+    "definitionTr": "enfeksiyon, iltihap",
+    "exampleSentence": "Before vaccines, many kids suffered from debilitating or deadly infections.",
+    "sourceName": "Science News Explores",
+    "sourceUrl": "https://www.snexplores.org/article/lets-learn-about-vaccines",
+    "ipa": "ɪnˈfekʃn",
+    "synonyms": [
+      "disease",
+      "virus"
+    ],
+    "antonyms": [],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "vaccine",
+    "word": "vaccine",
+    "partOfSpeech": "noun",
+    "definitionEn": "a substance put into the body to protect it from a disease",
+    "definitionTr": "aşı",
+    "exampleSentence": "Vaccines have made the world a much safer place — especially for children.",
+    "sourceName": "Science News Explores",
+    "sourceUrl": "https://www.snexplores.org/article/lets-learn-about-vaccines",
+    "ipa": "ˈvæksiːn",
+    "synonyms": [
+      "vaccination",
+      "jab"
+    ],
+    "antonyms": [],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "habit",
+    "word": "habit",
+    "partOfSpeech": "noun",
+    "definitionEn": "something that you do often and regularly, often without thinking",
+    "definitionTr": "alışkanlık",
+    "exampleSentence": "Their 2017 study includes a nationwide look at people's eating habits.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/4313210.html",
+    "ipa": "ˈhæbɪt",
+    "synonyms": [
+      "routine",
+      "practice",
+      "custom"
+    ],
+    "antonyms": [],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "addiction",
+    "word": "addiction",
+    "partOfSpeech": "noun",
+    "definitionEn": "a strong need to keep using or doing something, which is hard to stop",
+    "definitionTr": "bağımlılık",
+    "exampleSentence": "On the other hand, this immediate access to information may become an addiction.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/smartphone-use-may-lead-to-addiction-loneliness-depression/4365973.html",
+    "ipa": "əˈdɪkʃn",
+    "synonyms": [
+      "dependence"
+    ],
+    "antonyms": [],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "calorie",
+    "word": "calorie",
+    "partOfSpeech": "noun",
+    "definitionEn": "a unit for measuring how much energy food gives you",
+    "definitionTr": "kalori",
+    "exampleSentence": "How many calories we eat appears more important than what we eat when we eat too much.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/want-to-lose-weight-try-counting-calories-137520783/115397.html",
+    "ipa": "ˈkæləri",
+    "synonyms": [],
+    "antonyms": [],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "emergency",
+    "word": "emergency",
+    "partOfSpeech": "noun",
+    "definitionEn": "a sudden dangerous situation that needs action immediately",
+    "definitionTr": "acil durum",
+    "exampleSentence": "If you know first aid methods, you can be calmer and more helpful in case of emergency.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/learning-first-aid-what-to-do-until-you-find-medical-help/1499948.html",
+    "ipa": "ɪˈmɜːdʒənsi",
+    "synonyms": [
+      "crisis"
+    ],
+    "antonyms": [],
+    "topic": "health",
+    "level": "B1"
+  }
+]

@@ -1,0 +1,721 @@
+[
+  {
+    "id": "ability",
+    "word": "ability",
+    "partOfSpeech": "noun",
+    "definitionEn": "the power or skill to do something",
+    "definitionTr": "yetenek, beceri, kabiliyet",
+    "exampleSentence": "It also affects a person’s ability to think clearly before making decisions.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/college-students-mental-health/3500408.html",
+    "ipa": "əˈbɪləti",
+    "synonyms": [
+      "skill",
+      "capacity",
+      "talent"
+    ],
+    "antonyms": [
+      "inability"
+    ],
+    "topic": "thinking",
+    "level": "B1"
+  },
+  {
+    "id": "advice",
+    "word": "advice",
+    "partOfSpeech": "noun",
+    "definitionEn": "an opinion you give someone about what they should do",
+    "definitionTr": "tavsiye, öğüt",
+    "exampleSentence": "Communicating with students is also good advice for teachers.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/health-and-lifestyle-back-to-school-stress-part-2/4024122.html",
+    "ipa": "ədˈvaɪs",
+    "synonyms": [
+      "guidance",
+      "suggestion",
+      "tip"
+    ],
+    "antonyms": [],
+    "topic": "communication",
+    "level": "B1"
+  },
+  {
+    "id": "aware",
+    "word": "aware",
+    "partOfSpeech": "adjective",
+    "definitionEn": "knowing that something exists or is happening",
+    "definitionTr": "farkında, haberdar",
+    "exampleSentence": "I was aware that it was crazy.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/college-students-mental-health/3500408.html",
+    "ipa": "əˈweə",
+    "synonyms": [
+      "conscious",
+      "informed"
+    ],
+    "antonyms": [
+      "unaware"
+    ],
+    "topic": "thinking",
+    "level": "B1"
+  },
+  {
+    "id": "behaviour",
+    "word": "behaviour",
+    "partOfSpeech": "noun",
+    "definitionEn": "the way a person or animal acts",
+    "definitionTr": "davranış",
+    "exampleSentence": "Catherine Lewis is an expert on the science of human behavior and the mind.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/in-virus-crisis-people-find-purpose-in-helping-others/5438102.html",
+    "ipa": "bɪˈheɪvjə",
+    "synonyms": [
+      "conduct",
+      "actions"
+    ],
+    "antonyms": [],
+    "topic": "society",
+    "level": "B1"
+  },
+  {
+    "id": "attend",
+    "word": "attend",
+    "partOfSpeech": "verb",
+    "definitionEn": "to go to a place or event, such as a school or a meeting",
+    "definitionTr": "katılmak, (okula) devam etmek",
+    "exampleSentence": "In 2011, he decided to attend Bridgewater College in the American state of Virginia.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/international-students-at-university-of-vermont/3900596.html",
+    "ipa": "əˈtend",
+    "synonyms": [
+      "go to",
+      "be present at"
+    ],
+    "antonyms": [
+      "miss",
+      "skip"
+    ],
+    "topic": "education",
+    "level": "B1"
+  },
+  {
+    "id": "course",
+    "word": "course",
+    "partOfSpeech": "noun",
+    "definitionEn": "a set of lessons or classes on a subject",
+    "definitionTr": "ders, kurs",
+    "exampleSentence": "Graduate students who receive a grant get nine free credits to take courses.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/a-23-2009-02-18-voa1-83144107/114798.html",
+    "ipa": "kɔːs",
+    "synonyms": [
+      "class",
+      "programme"
+    ],
+    "antonyms": [],
+    "topic": "education",
+    "level": "B1"
+  },
+  {
+    "id": "degree",
+    "word": "degree",
+    "partOfSpeech": "noun",
+    "definitionEn": "a qualification a university gives you when you finish your studies",
+    "definitionTr": "diploma, (üniversite) derece",
+    "exampleSentence": "He just completed a bachelor's degree program in finance.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/international-students-at-boston-university/3936322.html",
+    "ipa": "dɪˈɡriː",
+    "synonyms": [
+      "qualification",
+      "diploma"
+    ],
+    "antonyms": [],
+    "topic": "education",
+    "level": "B1"
+  },
+  {
+    "id": "graduate",
+    "word": "graduate",
+    "partOfSpeech": "adjective",
+    "definitionEn": "connected with studies done after a first university degree",
+    "definitionTr": "lisansüstü",
+    "exampleSentence": "This is common for many graduate students at American colleges and universities.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/international-students-at-university-of-vermont/3900596.html",
+    "ipa": "ˈɡrædʒuət",
+    "synonyms": [
+      "postgraduate"
+    ],
+    "antonyms": [
+      "undergraduate"
+    ],
+    "topic": "education",
+    "level": "B1"
+  },
+  {
+    "id": "memorise",
+    "word": "memorise",
+    "partOfSpeech": "verb",
+    "definitionEn": "to learn something so well that you can remember it exactly",
+    "definitionTr": "ezberlemek",
+    "exampleSentence": "If you are like many language learners, you try to memorize lists of vocabulary words and grammar rules.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/education-memorization-quiet-study-places/3937491.html",
+    "ipa": "ˈmeməraɪz",
+    "synonyms": [
+      "learn by heart",
+      "remember"
+    ],
+    "antonyms": [
+      "forget"
+    ],
+    "topic": "education",
+    "level": "B1"
+  },
+  {
+    "id": "academic",
+    "word": "academic",
+    "partOfSpeech": "adjective",
+    "definitionEn": "connected with studying and learning in schools and universities",
+    "definitionTr": "akademik",
+    "exampleSentence": "Today we continue our series of expert suggestions for academic writing.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/tips-for-better-writing/2453053.html",
+    "ipa": "ˌækəˈdemɪk",
+    "synonyms": [
+      "educational",
+      "scholarly"
+    ],
+    "antonyms": [
+      "practical"
+    ],
+    "topic": "education",
+    "level": "B1"
+  },
+  {
+    "id": "curious",
+    "word": "curious",
+    "partOfSpeech": "adjective",
+    "definitionEn": "wanting to know or learn about something",
+    "definitionTr": "meraklı",
+    "exampleSentence": "Adults and teachers often praise children with curious minds for asking questions -- sometimes a lot of questions!",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/curiosity-killed-the-cat-/4567264.html",
+    "ipa": "ˈkjʊəriəs",
+    "synonyms": [
+      "inquisitive",
+      "interested"
+    ],
+    "antonyms": [
+      "uninterested",
+      "indifferent"
+    ],
+    "topic": "personality",
+    "level": "B1"
+  },
+  {
+    "id": "essay",
+    "word": "essay",
+    "partOfSpeech": "noun",
+    "definitionEn": "a short piece of writing on a subject, often done for school",
+    "definitionTr": "deneme, kompozisyon, makale",
+    "exampleSentence": "Ms. Ahern-Dodson starts a conversation with both students and professors planning to write a paper or essay.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/tips-for-better-writing/2453053.html",
+    "ipa": "ˈeseɪ",
+    "synonyms": [
+      "paper",
+      "composition"
+    ],
+    "antonyms": [],
+    "topic": "education",
+    "level": "B1"
+  },
+  {
+    "id": "scholarship",
+    "word": "scholarship",
+    "partOfSpeech": "noun",
+    "definitionEn": "money given to a student to help pay for their education",
+    "definitionTr": "burs",
+    "exampleSentence": "The scholarship pays seven thousand five hundred dollars a year for tuition.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/a-23-2009-02-18-voa1-83144107/114798.html",
+    "ipa": "ˈskɒləʃɪp",
+    "synonyms": [
+      "grant",
+      "award"
+    ],
+    "antonyms": [],
+    "topic": "education",
+    "level": "B1"
+  },
+  {
+    "id": "anxious",
+    "word": "anxious",
+    "partOfSpeech": "adjective",
+    "definitionEn": "worried and nervous about something that might happen",
+    "definitionTr": "endişeli, kaygılı",
+    "exampleSentence": "Nearly half of all students who sought help in recent years said they felt anxious.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/college-students-mental-health/3500408.html",
+    "ipa": "ˈæŋkʃəs",
+    "synonyms": [
+      "worried",
+      "nervous",
+      "uneasy"
+    ],
+    "antonyms": [
+      "calm",
+      "relaxed"
+    ],
+    "topic": "feelings",
+    "level": "B1"
+  },
+  {
+    "id": "ashamed",
+    "word": "ashamed",
+    "partOfSpeech": "adjective",
+    "definitionEn": "feeling bad or guilty because of something you did or are",
+    "definitionTr": "utanmış, mahcup",
+    "exampleSentence": "“I’m not ashamed that I wear a uniform,” she said.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/nigerian-woman-goes-to-school-for-first-time-/5835706.html",
+    "ipa": "əˈʃeɪmd",
+    "synonyms": [
+      "embarrassed",
+      "guilty"
+    ],
+    "antonyms": [
+      "proud"
+    ],
+    "topic": "feelings",
+    "level": "B1"
+  },
+  {
+    "id": "disappointed",
+    "word": "disappointed",
+    "partOfSpeech": "adjective",
+    "definitionEn": "unhappy because something was not as good as you hoped or did not happen",
+    "definitionTr": "hayal kırıklığına uğramış",
+    "exampleSentence": "To regret means to feel sorry for, sad about or disappointed in something you did or did not do.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/three-phrases-for-expressing-regret-in-english/5558739.html",
+    "ipa": "ˌdɪsəˈpɔɪntɪd",
+    "synonyms": [
+      "let down",
+      "unhappy"
+    ],
+    "antonyms": [
+      "pleased",
+      "satisfied"
+    ],
+    "topic": "feelings",
+    "level": "B1"
+  },
+  {
+    "id": "embarrassed",
+    "word": "embarrassed",
+    "partOfSpeech": "adjective",
+    "definitionEn": "feeling uncomfortable or silly in front of other people",
+    "definitionTr": "utanmış, mahcup, rezil olmuş",
+    "exampleSentence": "Ajayi’s daughter, Shola Adeboye, said at first, she was embarrassed that her mother attended school alongside children.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/nigerian-woman-goes-to-school-for-first-time-/5835706.html",
+    "ipa": "ɪmˈbærəst",
+    "synonyms": [
+      "ashamed",
+      "awkward"
+    ],
+    "antonyms": [
+      "confident"
+    ],
+    "topic": "feelings",
+    "level": "B1"
+  },
+  {
+    "id": "grateful",
+    "word": "grateful",
+    "partOfSpeech": "adjective",
+    "definitionEn": "feeling thankful because someone has helped you or given you something",
+    "definitionTr": "minnettar, müteşekkir",
+    "exampleSentence": "So, I'm really grateful that so many extraordinary writers joined me on this lonely journey and made it really un-lonely!",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/sharing-our-loneliness-may-help-us-feel-less-lonely/6563851.html",
+    "ipa": "ˈɡreɪtfl",
+    "synonyms": [
+      "thankful",
+      "appreciative"
+    ],
+    "antonyms": [
+      "ungrateful"
+    ],
+    "topic": "feelings",
+    "level": "B1"
+  },
+  {
+    "id": "lonely",
+    "word": "lonely",
+    "partOfSpeech": "adjective",
+    "definitionEn": "sad because you are alone or have no friends",
+    "definitionTr": "yalnız, kimsesiz",
+    "exampleSentence": "We all feel lonely.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/sharing-our-loneliness-may-help-us-feel-less-lonely/6563851.html",
+    "ipa": "ˈləʊnli",
+    "synonyms": [
+      "alone",
+      "isolated"
+    ],
+    "antonyms": [
+      "sociable"
+    ],
+    "topic": "feelings",
+    "level": "B1"
+  },
+  {
+    "id": "nervous",
+    "word": "nervous",
+    "partOfSpeech": "adjective",
+    "definitionEn": "worried or a little afraid about something",
+    "definitionTr": "gergin, sinirli, heyecanlı",
+    "exampleSentence": "Some students get so nervous before a test, they do poorly even if they know the material.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/anxious-students-gain-on-tests-by-writing-about-fears-114235749/113753.html",
+    "ipa": "ˈnɜːvəs",
+    "synonyms": [
+      "anxious",
+      "tense",
+      "worried"
+    ],
+    "antonyms": [
+      "calm",
+      "relaxed"
+    ],
+    "topic": "feelings",
+    "level": "B1"
+  },
+  {
+    "id": "calm",
+    "word": "calm",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make someone feel less worried, angry or excited",
+    "definitionTr": "sakinleştirmek, yatıştırmak",
+    "exampleSentence": "Others invite in yoga teachers and comfort dogs to help calm students.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/schools-stress-and-smartphones/4954464.html",
+    "ipa": "kɑːm",
+    "synonyms": [
+      "relax",
+      "soothe"
+    ],
+    "antonyms": [
+      "upset",
+      "excite"
+    ],
+    "topic": "feelings",
+    "level": "B1"
+  },
+  {
+    "id": "generous",
+    "word": "generous",
+    "partOfSpeech": "adjective",
+    "definitionEn": "happy to give money, time or help to other people",
+    "definitionTr": "cömert, eli açık",
+    "exampleSentence": "Scrooge greets the new morning as a generous, kind person.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/dont-be-a-scrooge/3108975.html",
+    "ipa": "ˈdʒenərəs",
+    "synonyms": [
+      "kind",
+      "giving"
+    ],
+    "antonyms": [
+      "mean",
+      "selfish"
+    ],
+    "topic": "personality",
+    "level": "B1"
+  },
+  {
+    "id": "selfish",
+    "word": "selfish",
+    "partOfSpeech": "adjective",
+    "definitionEn": "thinking only about yourself and not about other people",
+    "definitionTr": "bencil",
+    "exampleSentence": "Scrooges are selfish, and not just at Christmas time or the holidays.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/dont-be-a-scrooge/3108975.html",
+    "ipa": "ˈselfɪʃ",
+    "synonyms": [
+      "self-centred",
+      "greedy"
+    ],
+    "antonyms": [
+      "generous",
+      "unselfish"
+    ],
+    "topic": "personality",
+    "level": "B1"
+  },
+  {
+    "id": "regret",
+    "word": "regret",
+    "partOfSpeech": "verb",
+    "definitionEn": "to feel sorry or sad about something you did or did not do",
+    "definitionTr": "pişman olmak, üzülmek",
+    "exampleSentence": "I regret that purchase. It was a huge waste of money.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/three-phrases-for-expressing-regret-in-english/5558739.html",
+    "ipa": "rɪˈɡret",
+    "synonyms": [
+      "be sorry",
+      "repent"
+    ],
+    "antonyms": [],
+    "topic": "feelings",
+    "level": "B1"
+  },
+  {
+    "id": "rely",
+    "word": "rely",
+    "partOfSpeech": "verb",
+    "definitionEn": "to need or trust someone or something for help or support",
+    "definitionTr": "güvenmek, bel bağlamak, dayanmak",
+    "exampleSentence": "In English we even have the expression: to rely on the kindness of strangers.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/kindness-may-keep-you-healthy/5498044.html",
+    "ipa": "rɪˈlaɪ",
+    "synonyms": [
+      "depend",
+      "count on",
+      "trust"
+    ],
+    "antonyms": [],
+    "topic": "communication",
+    "level": "B1"
+  },
+  {
+    "id": "suggest",
+    "word": "suggest",
+    "partOfSpeech": "verb",
+    "definitionEn": "to show that something is probably true",
+    "definitionTr": "göstermek, işaret etmek, öne sürmek",
+    "exampleSentence": "New research suggests that, at least socially, a rejection should not include an apology.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/saying-sorry-might--not-help-person--you-are-rejecting/4030790.html",
+    "ipa": "səˈdʒest",
+    "synonyms": [
+      "indicate",
+      "imply"
+    ],
+    "antonyms": [],
+    "topic": "communication",
+    "level": "B1"
+  },
+  {
+    "id": "warn",
+    "word": "warn",
+    "partOfSpeech": "verb",
+    "definitionEn": "to tell someone about a possible danger or problem",
+    "definitionTr": "uyarmak, ikaz etmek",
+    "exampleSentence": "\"Curiosity killed the cat\" is an idiom we use to warn people.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/curiosity-killed-the-cat-/4567264.html",
+    "ipa": "wɔːn",
+    "synonyms": [
+      "caution",
+      "alert"
+    ],
+    "antonyms": [],
+    "topic": "communication",
+    "level": "B1"
+  },
+  {
+    "id": "approach",
+    "word": "approach",
+    "partOfSpeech": "noun",
+    "definitionEn": "a way of dealing with a situation or problem",
+    "definitionTr": "yaklaşım, yöntem",
+    "exampleSentence": "I think the best approach is to be a good listener.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/a-23-2005-08-02-voa5-83123467/117130.html",
+    "ipa": "əˈprəʊtʃ",
+    "synonyms": [
+      "method",
+      "way",
+      "strategy"
+    ],
+    "antonyms": [],
+    "topic": "thinking",
+    "level": "B1"
+  },
+  {
+    "id": "consider",
+    "word": "consider",
+    "partOfSpeech": "verb",
+    "definitionEn": "to think of someone or something in a particular way",
+    "definitionTr": "saymak, kabul etmek, düşünmek",
+    "exampleSentence": "Many people consider it to be good manners to say they are sorry when they turn down a request.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/saying-sorry-might--not-help-person--you-are-rejecting/4030790.html",
+    "ipa": "kənˈsɪdə",
+    "synonyms": [
+      "regard",
+      "think",
+      "view"
+    ],
+    "antonyms": [],
+    "topic": "thinking",
+    "level": "B1"
+  },
+  {
+    "id": "imagine",
+    "word": "imagine",
+    "partOfSpeech": "verb",
+    "definitionEn": "to form a picture or idea of something in your mind",
+    "definitionTr": "hayal etmek, tahmin etmek, düşünmek",
+    "exampleSentence": "You can imagine, there are a lot of differences between me rejecting a friend for a coffee date, versus me firing someone.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/saying-sorry-might--not-help-person--you-are-rejecting/4030790.html",
+    "ipa": "ɪˈmædʒɪn",
+    "synonyms": [
+      "picture",
+      "think"
+    ],
+    "antonyms": [],
+    "topic": "thinking",
+    "level": "B1"
+  },
+  {
+    "id": "judge",
+    "word": "judge",
+    "partOfSpeech": "verb",
+    "definitionEn": "to form an opinion about someone or something",
+    "definitionTr": "yargılamak, hüküm vermek",
+    "exampleSentence": "Zeng says this experience taught her not to judge people based on the way they look or how different they may seem.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/international-students-at-university-of-vermont/3900596.html",
+    "ipa": "dʒʌdʒ",
+    "synonyms": [
+      "assess",
+      "evaluate"
+    ],
+    "antonyms": [],
+    "topic": "thinking",
+    "level": "B1"
+  },
+  {
+    "id": "realise",
+    "word": "realise",
+    "partOfSpeech": "verb",
+    "definitionEn": "to understand or become aware of something",
+    "definitionTr": "farkına varmak, anlamak",
+    "exampleSentence": "But not even the students realized how much of a problem the devices were until Chavis did an in-class experiment.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/schools-stress-and-smartphones/4954464.html",
+    "ipa": "ˈriːəlaɪz",
+    "synonyms": [
+      "understand",
+      "notice"
+    ],
+    "antonyms": [
+      "overlook"
+    ],
+    "topic": "thinking",
+    "level": "B1"
+  },
+  {
+    "id": "struggle",
+    "word": "struggle",
+    "partOfSpeech": "verb",
+    "definitionEn": "to have a lot of difficulty with something",
+    "definitionTr": "mücadele etmek, zorlanmak, uğraşmak",
+    "exampleSentence": "He adds that he also struggles with depression.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/college-students-mental-health/3500408.html",
+    "ipa": "ˈstrʌɡl",
+    "synonyms": [
+      "fight",
+      "battle"
+    ],
+    "antonyms": [],
+    "topic": "everyday",
+    "level": "B1"
+  },
+  {
+    "id": "solution",
+    "word": "solution",
+    "partOfSpeech": "noun",
+    "definitionEn": "a way of solving a problem",
+    "definitionTr": "çözüm",
+    "exampleSentence": "Professor Beilock and another researcher, Gerardo Ramirez, have developed a possible solution.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/anxious-students-gain-on-tests-by-writing-about-fears-114235749/113753.html",
+    "ipa": "səˈluːʃn",
+    "synonyms": [
+      "answer",
+      "fix"
+    ],
+    "antonyms": [
+      "problem"
+    ],
+    "topic": "thinking",
+    "level": "B1"
+  },
+  {
+    "id": "effort",
+    "word": "effort",
+    "partOfSpeech": "noun",
+    "definitionEn": "physical or mental work needed to do something",
+    "definitionTr": "çaba, gayret",
+    "exampleSentence": "They also told them that their performance would affect other students as part of a team effort.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/anxious-students-gain-on-tests-by-writing-about-fears-114235749/113753.html",
+    "ipa": "ˈefət",
+    "synonyms": [
+      "work",
+      "attempt"
+    ],
+    "antonyms": [],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "value",
+    "word": "value",
+    "partOfSpeech": "noun",
+    "definitionEn": "how important or useful something is",
+    "definitionTr": "değer, önem",
+    "exampleSentence": "He says he placed equal value on study programs.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/international-students-at-boston-university/3936322.html",
+    "ipa": "ˈvæljuː",
+    "synonyms": [
+      "importance",
+      "worth"
+    ],
+    "antonyms": [],
+    "topic": "thinking",
+    "level": "B1"
+  },
+  {
+    "id": "worth",
+    "word": "worth",
+    "partOfSpeech": "adjective",
+    "definitionEn": "good or useful enough to do, even if it costs time, money or effort",
+    "definitionTr": "değer, -e değer",
+    "exampleSentence": "But the second part -- \"satisfaction brought it back\" -- shows that the risk might be worth it.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/curiosity-killed-the-cat-/4567264.html",
+    "ipa": "wɜːθ",
+    "synonyms": [
+      "worthwhile"
+    ],
+    "antonyms": [
+      "worthless"
+    ],
+    "topic": "money",
+    "level": "B1"
+  }
+]

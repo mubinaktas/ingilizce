@@ -1,0 +1,1019 @@
+[
+  {
+    "id": "destination",
+    "word": "destination",
+    "partOfSpeech": "noun",
+    "definitionEn": "the place where someone is going at the end of a trip",
+    "definitionTr": "varış yeri, gidilecek yer",
+    "exampleSentence": "You are supposed to fly another plane from Chicago to your final destination.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/words-to-travel-with-part-2-airports/4697903.html",
+    "ipa": "ˌdestɪˈneɪʃn",
+    "synonyms": [
+      "goal",
+      "end point"
+    ],
+    "antonyms": [
+      "origin",
+      "starting point"
+    ],
+    "topic": "travel",
+    "level": "B1"
+  },
+  {
+    "id": "luggage",
+    "word": "luggage",
+    "partOfSpeech": "noun",
+    "definitionEn": "the bags and cases you take with you when you travel",
+    "definitionTr": "bagaj, valiz",
+    "exampleSentence": "This means giving your bags, also called luggage, to an airline employee to be stored during the flight.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/words-to-travel-with-part-2-airports/4697903.html",
+    "ipa": "ˈlʌɡɪdʒ",
+    "synonyms": [
+      "baggage",
+      "bags"
+    ],
+    "antonyms": [],
+    "topic": "travel",
+    "level": "B1"
+  },
+  {
+    "id": "passenger",
+    "word": "passenger",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person travelling in a car, bus, train, plane or ship who is not driving it",
+    "definitionTr": "yolcu",
+    "exampleSentence": "Attention passengers on flight 95 to Chicago: Your flight has been delayed due to weather conditions.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/words-to-travel-with-part-2-airports/4697903.html",
+    "ipa": "ˈpæsɪndʒə(r)",
+    "synonyms": [
+      "traveller",
+      "rider"
+    ],
+    "antonyms": [
+      "driver"
+    ],
+    "topic": "travel",
+    "level": "B1"
+  },
+  {
+    "id": "reservation",
+    "word": "reservation",
+    "partOfSpeech": "noun",
+    "definitionEn": "an arrangement to keep a seat, room or table for you",
+    "definitionTr": "rezervasyon, yer ayırtma",
+    "exampleSentence": "If you use the machine, you can enter the ticket or reservation number you received when you purchased the flight.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/words-to-travel-with-part-2-airports/4697903.html",
+    "ipa": "ˌrezəˈveɪʃn",
+    "synonyms": [
+      "booking"
+    ],
+    "antonyms": [],
+    "topic": "travel",
+    "level": "B1"
+  },
+  {
+    "id": "delay",
+    "word": "delay",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make something happen later than planned",
+    "definitionTr": "geciktirmek, ertelemek",
+    "exampleSentence": "So, your flight is delayed three hours.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/words-to-travel-with-part-2-airports/4697903.html",
+    "ipa": "dɪˈleɪ",
+    "synonyms": [
+      "postpone",
+      "hold up"
+    ],
+    "antonyms": [
+      "hurry",
+      "speed up"
+    ],
+    "topic": "travel",
+    "level": "B1"
+  },
+  {
+    "id": "abroad",
+    "word": "abroad",
+    "partOfSpeech": "adverb",
+    "definitionEn": "in or to a foreign country",
+    "definitionTr": "yurt dışında, yurt dışına",
+    "exampleSentence": "Her mother spent one year studying abroad through an international exchange program with a French school.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/number-of-us-college-students-studying-abroad-growing/4701370.html",
+    "ipa": "əˈbrɔːd",
+    "synonyms": [
+      "overseas"
+    ],
+    "antonyms": [
+      "at home"
+    ],
+    "topic": "travel",
+    "level": "B1"
+  },
+  {
+    "id": "border",
+    "word": "border",
+    "partOfSpeech": "noun",
+    "definitionEn": "the line that divides two countries",
+    "definitionTr": "sınır",
+    "exampleSentence": "The study involved data on about 320,000 Hondurans caught at the U.S.-Mexico border from 2012 to 2019.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/us-could-consider-protections-for-climate-refugees-/5864464.html",
+    "ipa": "ˈbɔːdə(r)",
+    "synonyms": [
+      "frontier",
+      "boundary"
+    ],
+    "antonyms": [],
+    "topic": "travel",
+    "level": "B1"
+  },
+  {
+    "id": "crowd",
+    "word": "crowd",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large number of people together in one place",
+    "definitionTr": "kalabalık",
+    "exampleSentence": "They can enjoy more outdoor activities, cleaner air, fewer crowds and a less competitive educational environment.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/rural-south-korean-schools-welcome-seoul-students/6868477.html",
+    "ipa": "kraʊd",
+    "synonyms": [
+      "mass",
+      "throng"
+    ],
+    "antonyms": [],
+    "topic": "everyday",
+    "level": "B1"
+  },
+  {
+    "id": "explore",
+    "word": "explore",
+    "partOfSpeech": "verb",
+    "definitionEn": "to look at or think about something carefully to learn more about it",
+    "definitionTr": "keşfetmek, araştırmak, incelemek",
+    "exampleSentence": "Researchers are also exploring the idea of hybrid ferries – boats powered by traditional fuel and electricity.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/workers-escape-crowds-on-san-francisco-ferries/1936478.html",
+    "ipa": "ɪkˈsplɔː(r)",
+    "synonyms": [
+      "investigate",
+      "examine"
+    ],
+    "antonyms": [
+      "ignore"
+    ],
+    "topic": "travel",
+    "level": "B1"
+  },
+  {
+    "id": "local",
+    "word": "local",
+    "partOfSpeech": "adjective",
+    "definitionEn": "belonging to or relating to a particular area or place",
+    "definitionTr": "yerel, mahalli",
+    "exampleSentence": "However, they were forced to turn those efforts toward the local Kenyan market during the pandemic.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/kenyan-tourism-begins-recovery-from-pandemic-with-local-travel/6405624.html",
+    "ipa": "ˈləʊkl",
+    "synonyms": [
+      "regional",
+      "nearby"
+    ],
+    "antonyms": [
+      "national",
+      "foreign"
+    ],
+    "topic": "society",
+    "level": "B1"
+  },
+  {
+    "id": "souvenir",
+    "word": "souvenir",
+    "partOfSpeech": "noun",
+    "definitionEn": "something you buy or keep to remember a place or event",
+    "definitionTr": "hatıra, hediyelik eşya",
+    "exampleSentence": "A souvenir shop, displaying intricate glass mosaics, invites exploration.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/skhidnytsia-my-beloved-retreat/7513015.html",
+    "ipa": "ˌsuːvəˈnɪə(r)",
+    "synonyms": [
+      "memento",
+      "keepsake"
+    ],
+    "antonyms": [],
+    "topic": "travel",
+    "level": "B1"
+  },
+  {
+    "id": "rural",
+    "word": "rural",
+    "partOfSpeech": "adjective",
+    "definitionEn": "connected with the countryside, not towns or cities",
+    "definitionTr": "kırsal",
+    "exampleSentence": "In the 1970s, more than 800 students filled the classrooms of Cheontae Elementary School in rural Hwasun County.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/rural-south-korean-schools-welcome-seoul-students/6868477.html",
+    "ipa": "ˈrʊərəl",
+    "synonyms": [
+      "country",
+      "rustic"
+    ],
+    "antonyms": [
+      "urban"
+    ],
+    "topic": "society",
+    "level": "B1"
+  },
+  {
+    "id": "traffic",
+    "word": "traffic",
+    "partOfSpeech": "noun",
+    "definitionEn": "the cars, buses and other vehicles moving on roads",
+    "definitionTr": "trafik",
+    "exampleSentence": "Vehicle traffic is getting worse in the United States and many cities in the world, a recent study has found.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/is-there-an-answer-for-traffic-congestion-/5323360.html",
+    "ipa": "ˈtræfɪk",
+    "synonyms": [
+      "congestion"
+    ],
+    "antonyms": [],
+    "topic": "travel",
+    "level": "B1"
+  },
+  {
+    "id": "vehicle",
+    "word": "vehicle",
+    "partOfSpeech": "noun",
+    "definitionEn": "a machine such as a car, bus or truck that carries people or things",
+    "definitionTr": "araç, taşıt",
+    "exampleSentence": "Ferries have been moving people and their vehicles around San Francisco Bay for more than 150 years.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/workers-escape-crowds-on-san-francisco-ferries/1936478.html",
+    "ipa": "ˈviːəkl",
+    "synonyms": [
+      "car",
+      "automobile"
+    ],
+    "antonyms": [],
+    "topic": "travel",
+    "level": "B1"
+  },
+  {
+    "id": "commute",
+    "word": "commute",
+    "partOfSpeech": "verb",
+    "definitionEn": "to travel regularly between your home and your place of work or study",
+    "definitionTr": "işe gidip gelmek",
+    "exampleSentence": "Commuting is often a major issue in America’s big cities.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/workers-escape-crowds-on-san-francisco-ferries/1936478.html",
+    "ipa": "kəˈmjuːt",
+    "synonyms": [
+      "travel to work"
+    ],
+    "antonyms": [],
+    "topic": "travel",
+    "level": "B1"
+  },
+  {
+    "id": "neighbourhood",
+    "word": "neighbourhood",
+    "partOfSpeech": "noun",
+    "definitionEn": "a part of a town where people live",
+    "definitionTr": "mahalle, semt",
+    "exampleSentence": "London is promoting neighborhoods such as Greenwich and Richmond.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/too-much-tourism/4118421.html",
+    "ipa": "ˈneɪbəhʊd",
+    "synonyms": [
+      "district",
+      "area",
+      "community"
+    ],
+    "antonyms": [],
+    "topic": "society",
+    "level": "B1"
+  },
+  {
+    "id": "celebrity",
+    "word": "celebrity",
+    "partOfSpeech": "noun",
+    "definitionEn": "a famous person, especially in entertainment",
+    "definitionTr": "ünlü, şöhret",
+    "exampleSentence": "Judge Frank Caprio is a celebrity in the city of Providence, Rhode Island.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/traffic-court-video/3716728.html",
+    "ipa": "səˈlebrəti",
+    "synonyms": [
+      "star",
+      "famous person"
+    ],
+    "antonyms": [
+      "nobody"
+    ],
+    "topic": "media",
+    "level": "B1"
+  },
+  {
+    "id": "issue",
+    "word": "issue",
+    "partOfSpeech": "noun",
+    "definitionEn": "a problem or important subject that people discuss",
+    "definitionTr": "konu, mesele, sorun",
+    "exampleSentence": "This year, the government in Singapore released a song dealing with a population issue.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/older-populations-are-a-fact-of-life-for-many-countries/1554096.html",
+    "ipa": "ˈɪʃuː",
+    "synonyms": [
+      "problem",
+      "matter",
+      "topic"
+    ],
+    "antonyms": [],
+    "topic": "society",
+    "level": "B1"
+  },
+  {
+    "id": "journalist",
+    "word": "journalist",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person whose job is to collect and write news",
+    "definitionTr": "gazeteci",
+    "exampleSentence": "Turkey continues to have the highest rate of putting journalists in prison.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/new-report-warn-of-worldwide-threats-to-freedom-of-the-press/4364618.html",
+    "ipa": "ˈdʒɜːnəlɪst",
+    "synonyms": [
+      "reporter",
+      "correspondent"
+    ],
+    "antonyms": [],
+    "topic": "media",
+    "level": "B1"
+  },
+  {
+    "id": "opinion",
+    "word": "opinion",
+    "partOfSpeech": "noun",
+    "definitionEn": "what you think or believe about something",
+    "definitionTr": "görüş, fikir",
+    "exampleSentence": "And, it demonstrates ways to separate news from opinion.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/news-litaracy-introduction-news-through-time/4387984.html",
+    "ipa": "əˈpɪnjən",
+    "synonyms": [
+      "view",
+      "belief",
+      "point of view"
+    ],
+    "antonyms": [
+      "fact"
+    ],
+    "topic": "media",
+    "level": "B1"
+  },
+  {
+    "id": "publish",
+    "word": "publish",
+    "partOfSpeech": "verb",
+    "definitionEn": "to print or put a piece of writing online so people can read it",
+    "definitionTr": "yayımlamak, yayınlamak",
+    "exampleSentence": "A 2020 study published in the journal Nature found that a consistent sleep schedule can improve test performance.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/study-students-who-slept-less-struggled-more-in-school/7023690.html",
+    "ipa": "ˈpʌblɪʃ",
+    "synonyms": [
+      "release",
+      "print"
+    ],
+    "antonyms": [],
+    "topic": "media",
+    "level": "B1"
+  },
+  {
+    "id": "rumour",
+    "word": "rumour",
+    "partOfSpeech": "noun",
+    "definitionEn": "a story that people pass on which may not be true",
+    "definitionTr": "söylenti, dedikodu",
+    "exampleSentence": "If someone makes up a rumor that goes against what they expected, you are more likely to pass it forward.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/study-finds-fake-news-spreads-faster-and-farther-than-truth/4298347.html",
+    "ipa": "ˈruːmə(r)",
+    "synonyms": [
+      "gossip",
+      "hearsay"
+    ],
+    "antonyms": [
+      "fact"
+    ],
+    "topic": "media",
+    "level": "B1"
+  },
+  {
+    "id": "viral",
+    "word": "viral",
+    "partOfSpeech": "adjective",
+    "definitionEn": "spreading very quickly on the internet to many people",
+    "definitionTr": "viral, internette hızla yayılan",
+    "exampleSentence": "Last year, a fake news story about a Washington pizza restaurant went viral, causing a gunman to open fire at the business.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/news-litaracy-introduction-news-through-time/4387984.html",
+    "ipa": "ˈvaɪrəl",
+    "synonyms": [
+      "popular",
+      "trending"
+    ],
+    "antonyms": [],
+    "topic": "media",
+    "level": "B1"
+  },
+  {
+    "id": "attract",
+    "word": "attract",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make people want to come to a place or take part in something",
+    "definitionTr": "çekmek, cezbetmek",
+    "exampleSentence": "He wants to one day attract enough students to expand the program to rural areas nationwide.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/rural-south-korean-schools-welcome-seoul-students/6868477.html",
+    "ipa": "əˈtrækt",
+    "synonyms": [
+      "draw",
+      "pull in"
+    ],
+    "antonyms": [
+      "repel",
+      "drive away"
+    ],
+    "topic": "everyday",
+    "level": "B1"
+  },
+  {
+    "id": "increase",
+    "word": "increase",
+    "partOfSpeech": "noun",
+    "definitionEn": "a rise in the number, amount or level of something",
+    "definitionTr": "artış",
+    "exampleSentence": "That is an increase of two hours from 2017.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/is-there-an-answer-for-traffic-congestion-/5323360.html",
+    "ipa": "ˈɪŋkriːs",
+    "synonyms": [
+      "rise",
+      "growth"
+    ],
+    "antonyms": [
+      "decrease",
+      "fall"
+    ],
+    "topic": "everyday",
+    "level": "B1"
+  },
+  {
+    "id": "include",
+    "word": "include",
+    "partOfSpeech": "verb",
+    "definitionEn": "to have something as one part of a group or a whole",
+    "definitionTr": "içermek, kapsamak",
+    "exampleSentence": "They include improved nutrition, medical developments, better health care, education and economic well-being.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/older-populations-are-a-fact-of-life-for-many-countries/1554096.html",
+    "ipa": "ɪnˈkluːd",
+    "synonyms": [
+      "contain",
+      "involve"
+    ],
+    "antonyms": [
+      "exclude"
+    ],
+    "topic": "everyday",
+    "level": "B1"
+  },
+  {
+    "id": "likely",
+    "word": "likely",
+    "partOfSpeech": "adjective",
+    "definitionEn": "probably going to happen or be true",
+    "definitionTr": "muhtemel, olası",
+    "exampleSentence": "And it is likely to continue to increase.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/indian-students-rush-to-attend-colleges-in-other-countries-/6736632.html",
+    "ipa": "ˈlaɪkli",
+    "synonyms": [
+      "probable",
+      "expected"
+    ],
+    "antonyms": [
+      "unlikely"
+    ],
+    "topic": "thinking",
+    "level": "B1"
+  },
+  {
+    "id": "previous",
+    "word": "previous",
+    "partOfSpeech": "adjective",
+    "definitionEn": "happening or existing before the one you are talking about",
+    "definitionTr": "önceki",
+    "exampleSentence": "That represents an increase of 35 percent from the previous year.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/chinese-students-shift-from-us-to-australia-britain/7778485.html",
+    "ipa": "ˈpriːviəs",
+    "synonyms": [
+      "earlier",
+      "former",
+      "prior"
+    ],
+    "antonyms": [
+      "next",
+      "following"
+    ],
+    "topic": "everyday",
+    "level": "B1"
+  },
+  {
+    "id": "permanent",
+    "word": "permanent",
+    "partOfSpeech": "adjective",
+    "definitionEn": "lasting for a long time or for ever",
+    "definitionTr": "kalıcı, daimi",
+    "exampleSentence": "“The ease of securing permanent residency has become a big draw,” he said.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/indian-students-rush-to-attend-colleges-in-other-countries-/6736632.html",
+    "ipa": "ˈpɜːmənənt",
+    "synonyms": [
+      "lasting",
+      "long-term"
+    ],
+    "antonyms": [
+      "temporary"
+    ],
+    "topic": "everyday",
+    "level": "B1"
+  },
+  {
+    "id": "extreme",
+    "word": "extreme",
+    "partOfSpeech": "adjective",
+    "definitionEn": "very great, severe or unusual",
+    "definitionTr": "aşırı, uç, şiddetli",
+    "exampleSentence": "Extreme weather events in 2021 have broken records around the world.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/climate-change-worsened-weather-extremes-in-2021/6354838.html",
+    "ipa": "ɪkˈstriːm",
+    "synonyms": [
+      "severe",
+      "intense"
+    ],
+    "antonyms": [
+      "mild",
+      "moderate"
+    ],
+    "topic": "environment",
+    "level": "B1"
+  },
+  {
+    "id": "eventually",
+    "word": "eventually",
+    "partOfSpeech": "adverb",
+    "definitionEn": "in the end, after a long time",
+    "definitionTr": "sonunda, eninde sonunda",
+    "exampleSentence": "With hard work and careful study, you will eventually understand how to use these terms with ease.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/finally-eventually-ultimately-what-s-the-difference-/5922408.html",
+    "ipa": "ɪˈventʃuəli",
+    "synonyms": [
+      "finally",
+      "in the end"
+    ],
+    "antonyms": [],
+    "topic": "linking",
+    "level": "B1"
+  },
+  {
+    "id": "actually",
+    "word": "actually",
+    "partOfSpeech": "adverb",
+    "definitionEn": "used to show what is really true, often when it is surprising",
+    "definitionTr": "aslında, gerçekte",
+    "exampleSentence": "But, there actually are judges out there like Frank Caprio.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/traffic-court-video/3716728.html",
+    "ipa": "ˈæktʃuəli",
+    "synonyms": [
+      "really",
+      "in fact"
+    ],
+    "antonyms": [],
+    "topic": "linking",
+    "level": "B1"
+  },
+  {
+    "id": "recently",
+    "word": "recently",
+    "partOfSpeech": "adverb",
+    "definitionEn": "not long ago",
+    "definitionTr": "son zamanlarda, yakın zamanda",
+    "exampleSentence": "He spoke recently to tourism ministers at London's World Travel Market.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/too-much-tourism/4118421.html",
+    "ipa": "ˈriːsntli",
+    "synonyms": [
+      "lately",
+      "newly"
+    ],
+    "antonyms": [
+      "long ago"
+    ],
+    "topic": "linking",
+    "level": "B1"
+  },
+  {
+    "id": "despite",
+    "word": "despite",
+    "partOfSpeech": "preposition",
+    "definitionEn": "used to say that something happens even though something else might prevent it",
+    "definitionTr": "-e rağmen, -e karşın",
+    "exampleSentence": "That artist is very creative despite having limited resources.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/improve-writing-contrast-concession/3163659.html",
+    "ipa": "dɪˈspaɪt",
+    "synonyms": [
+      "in spite of"
+    ],
+    "antonyms": [
+      "because of"
+    ],
+    "topic": "linking",
+    "level": "B1"
+  },
+  {
+    "id": "although",
+    "word": "although",
+    "partOfSpeech": "conjunction",
+    "definitionEn": "used to introduce a fact that makes the main idea seem surprising",
+    "definitionTr": "-e rağmen, -dığı halde",
+    "exampleSentence": "I managed to fall asleep although we were watching an action movie.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/improve-writing-contrast-concession/3163659.html",
+    "ipa": "ɔːlˈðəʊ",
+    "synonyms": [
+      "though",
+      "even though"
+    ],
+    "antonyms": [],
+    "topic": "linking",
+    "level": "B1"
+  },
+  {
+    "id": "according-to",
+    "word": "according to",
+    "partOfSpeech": "preposition",
+    "definitionEn": "as said or reported by a person, group or document",
+    "definitionTr": "-e göre",
+    "exampleSentence": "In the 2016 presidential election, only half of 18-to-29 year-olds voted, according to a report by the Brookings Institution.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/young-people-worry-about-divided-america-and-false-news/3825379.html",
+    "ipa": "əˈkɔːdɪŋ tuː",
+    "synonyms": [
+      "as reported by",
+      "in the words of"
+    ],
+    "antonyms": [],
+    "topic": "linking",
+    "level": "B1"
+  },
+  {
+    "id": "instead",
+    "word": "instead",
+    "partOfSpeech": "adverb",
+    "definitionEn": "in place of someone or something else",
+    "definitionTr": "onun yerine, bunun yerine",
+    "exampleSentence": "Let’s meet tomorrow instead.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/excitement-three-part-phrasal-verbs/3528821.html",
+    "ipa": "ɪnˈsted",
+    "synonyms": [
+      "rather",
+      "alternatively"
+    ],
+    "antonyms": [],
+    "topic": "linking",
+    "level": "B1"
+  },
+  {
+    "id": "threat",
+    "word": "threat",
+    "partOfSpeech": "noun",
+    "definitionEn": "something or someone that could cause harm or danger",
+    "definitionTr": "tehdit",
+    "exampleSentence": "Now, the report said, populist leaders present a major threat to free expression.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/new-report-warn-of-worldwide-threats-to-freedom-of-the-press/4364618.html",
+    "ipa": "θret",
+    "synonyms": [
+      "danger",
+      "risk"
+    ],
+    "antonyms": [
+      "safety"
+    ],
+    "topic": "politics",
+    "level": "B1"
+  },
+  {
+    "id": "risk",
+    "word": "risk",
+    "partOfSpeech": "noun",
+    "definitionEn": "the possibility that something bad or unpleasant will happen",
+    "definitionTr": "risk, tehlike",
+    "exampleSentence": "Sachin thinks the financial risk is worth it.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/indian-students-rush-to-attend-colleges-in-other-countries-/6736632.html",
+    "ipa": "rɪsk",
+    "synonyms": [
+      "danger",
+      "chance"
+    ],
+    "antonyms": [
+      "safety"
+    ],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "rate",
+    "word": "rate",
+    "partOfSpeech": "noun",
+    "definitionEn": "how often something happens, or how many, as a number or percentage",
+    "definitionTr": "oran",
+    "exampleSentence": "South Africa is also dealing with an unemployment rate of more than 32 percent.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/south-africa-s-health-train-travels-to-patients-in-need/7788125.html",
+    "ipa": "reɪt",
+    "synonyms": [
+      "level",
+      "percentage",
+      "ratio"
+    ],
+    "antonyms": [],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "tradition",
+    "word": "tradition",
+    "partOfSpeech": "noun",
+    "definitionEn": "a belief or way of doing things that has continued for a long time",
+    "definitionTr": "gelenek",
+    "exampleSentence": "On summer evenings, as per tradition, an open-air theater hosts concerts and performances.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/skhidnytsia-my-beloved-retreat/7513015.html",
+    "ipa": "trəˈdɪʃn",
+    "synonyms": [
+      "custom",
+      "practice"
+    ],
+    "antonyms": [
+      "innovation"
+    ],
+    "topic": "culture",
+    "level": "B1"
+  },
+  {
+    "id": "culture",
+    "word": "culture",
+    "partOfSpeech": "noun",
+    "definitionEn": "the customs, beliefs, art and way of life of a group of people",
+    "definitionTr": "kültür",
+    "exampleSentence": "Eden Center plays a big part in “keeping the culture together,” Tran added.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/eden-center-is-the-heart-of-vietnamese-culture-in-washington/6295613.html",
+    "ipa": "ˈkʌltʃə(r)",
+    "synonyms": [
+      "civilization",
+      "way of life"
+    ],
+    "antonyms": [],
+    "topic": "culture",
+    "level": "B1"
+  },
+  {
+    "id": "festival",
+    "word": "festival",
+    "partOfSpeech": "noun",
+    "definitionEn": "a special day or period when people celebrate something, often with events",
+    "definitionTr": "festival, bayram, şenlik",
+    "exampleSentence": "It holds traditional Vietnamese festivals and other cultural events throughout the year.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/eden-center-is-the-heart-of-vietnamese-culture-in-washington/6295613.html",
+    "ipa": "ˈfestɪvl",
+    "synonyms": [
+      "celebration",
+      "fair",
+      "carnival"
+    ],
+    "antonyms": [],
+    "topic": "culture",
+    "level": "B1"
+  },
+  {
+    "id": "population",
+    "word": "population",
+    "partOfSpeech": "noun",
+    "definitionEn": "all the people who live in a country or area",
+    "definitionTr": "nüfus",
+    "exampleSentence": "Japan has the world’s oldest population.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/older-populations-are-a-fact-of-life-for-many-countries/1554096.html",
+    "ipa": "ˌpɒpjuˈleɪʃn",
+    "synonyms": [
+      "inhabitants",
+      "people"
+    ],
+    "antonyms": [],
+    "topic": "society",
+    "level": "B1"
+  },
+  {
+    "id": "figure-out",
+    "word": "figure out",
+    "partOfSpeech": "phrasal verb",
+    "definitionEn": "to understand something or find the answer after thinking",
+    "definitionTr": "çözmek, anlamak, bulmak",
+    "exampleSentence": "Have you figured out an Everyday Grammar topic for next week?",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/phrasal-verbs-problem-solving-and-grammar-/6079181.html",
+    "ipa": "ˈfɪɡər aʊt",
+    "synonyms": [
+      "work out",
+      "solve"
+    ],
+    "antonyms": [],
+    "topic": "thinking",
+    "level": "B1"
+  },
+  {
+    "id": "give-up",
+    "word": "give up",
+    "partOfSpeech": "phrasal verb",
+    "definitionEn": "to stop doing something",
+    "definitionTr": "bırakmak, vazgeçmek",
+    "exampleSentence": "Your singing is beautiful – don’t give it up.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/learn-10-useul-separable-phrasal-verbs/3628393.html",
+    "ipa": "ɡɪv ʌp",
+    "synonyms": [
+      "quit",
+      "stop"
+    ],
+    "antonyms": [
+      "continue",
+      "keep on"
+    ],
+    "topic": "everyday",
+    "level": "B1"
+  },
+  {
+    "id": "look-forward-to",
+    "word": "look forward to",
+    "partOfSpeech": "phrasal verb",
+    "definitionEn": "to feel happy and excited about something that is going to happen",
+    "definitionTr": "dört gözle beklemek, sabırsızlıkla beklemek",
+    "exampleSentence": "I’m looking forward to vacation!",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/excitement-three-part-phrasal-verbs/3528821.html",
+    "ipa": "lʊk ˈfɔːwəd tuː",
+    "synonyms": [
+      "anticipate"
+    ],
+    "antonyms": [
+      "dread"
+    ],
+    "topic": "feelings",
+    "level": "B1"
+  },
+  {
+    "id": "find-out",
+    "word": "find out",
+    "partOfSpeech": "phrasal verb",
+    "definitionEn": "to get information or learn a fact",
+    "definitionTr": "öğrenmek, bulmak, ortaya çıkarmak",
+    "exampleSentence": "Here's the question airline employees ask to find out if you want to check bags:",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/words-to-travel-with-part-2-airports/4697903.html",
+    "ipa": "faɪnd aʊt",
+    "synonyms": [
+      "discover",
+      "learn"
+    ],
+    "antonyms": [],
+    "topic": "everyday",
+    "level": "B1"
+  },
+  {
+    "id": "turn-down",
+    "word": "turn down",
+    "partOfSpeech": "phrasal verb",
+    "definitionEn": "to say no to an offer or request",
+    "definitionTr": "reddetmek, geri çevirmek",
+    "exampleSentence": "Many people consider it to be good manners to say they are sorry when they turn down a request.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/saying-sorry-might--not-help-person--you-are-rejecting/4030790.html",
+    "ipa": "tɜːn daʊn",
+    "synonyms": [
+      "refuse",
+      "reject",
+      "decline"
+    ],
+    "antonyms": [
+      "accept"
+    ],
+    "topic": "communication",
+    "level": "B1"
+  },
+  {
+    "id": "come-up-with",
+    "word": "come up with",
+    "partOfSpeech": "phrasal verb",
+    "definitionEn": "to think of an idea, plan or answer",
+    "definitionTr": "(fikir) bulmak, ortaya atmak",
+    "exampleSentence": "Let’s come up with some ideas on where to hold the birthday party.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/excitement-three-part-phrasal-verbs/3528821.html",
+    "ipa": "kʌm ʌp wɪð",
+    "synonyms": [
+      "think of",
+      "suggest"
+    ],
+    "antonyms": [],
+    "topic": "thinking",
+    "level": "B1"
+  },
+  {
+    "id": "deal-with",
+    "word": "deal with",
+    "partOfSpeech": "phrasal verb",
+    "definitionEn": "to take action to solve a problem or handle a situation or person",
+    "definitionTr": "ilgilenmek, başa çıkmak, uğraşmak",
+    "exampleSentence": "And more companies want employees who speak foreign languages and know how to deal with people from other cultures.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/number-of-us-college-students-studying-abroad-growing/4701370.html",
+    "ipa": "diːl wɪð",
+    "synonyms": [
+      "handle",
+      "manage",
+      "cope with"
+    ],
+    "antonyms": [
+      "ignore"
+    ],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "run-out-of",
+    "word": "run out of",
+    "partOfSpeech": "phrasal verb",
+    "definitionEn": "to use all of something so there is none left",
+    "definitionTr": "tüketmek, -i bitmek",
+    "exampleSentence": "I’m sorry, but I’ve run out of time.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/excitement-three-part-phrasal-verbs/3528821.html",
+    "ipa": "rʌn aʊt əv",
+    "synonyms": [
+      "use up"
+    ],
+    "antonyms": [],
+    "topic": "everyday",
+    "level": "B1"
+  },
+  {
+    "id": "put-off",
+    "word": "put off",
+    "partOfSpeech": "phrasal verb",
+    "definitionEn": "to decide to do something later than planned",
+    "definitionTr": "ertelemek",
+    "exampleSentence": "It has been a busy week, but I can’t put these tasks off any longer.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/common-phrasal-verbs-with-off-/5745393.html",
+    "ipa": "pʊt ɒf",
+    "synonyms": [
+      "postpone",
+      "delay"
+    ],
+    "antonyms": [
+      "bring forward"
+    ],
+    "topic": "everyday",
+    "level": "B1"
+  }
+]

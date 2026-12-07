@@ -1,0 +1,1254 @@
+[
+  {
+    "id": "achieve",
+    "word": "achieve",
+    "partOfSpeech": "verb",
+    "definitionEn": "to succeed in doing or getting something after trying hard",
+    "definitionTr": "başarmak, elde etmek",
+    "exampleSentence": "If you want to achieve something, clearly identify it and write it down.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/ways-to-achieve-your-goals/4758976.html",
+    "ipa": "əˈtʃiːv",
+    "synonyms": [
+      "accomplish",
+      "reach"
+    ],
+    "antonyms": [
+      "fail"
+    ],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "afford",
+    "word": "afford",
+    "partOfSpeech": "verb",
+    "definitionEn": "to have enough money, time or ability to do or have something",
+    "definitionTr": "(parası/gücü) yetmek, göze alabilmek",
+    "exampleSentence": "The world cannot afford to turn its back on IDA countries.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/world-bank-difference-between-rich-poor-countries-is-growing/7571142.html",
+    "ipa": "əˈfɔːd",
+    "synonyms": [],
+    "antonyms": [],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "apply",
+    "word": "apply",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make a formal request, usually in writing, for something such as a job, a place at a school or money",
+    "definitionTr": "başvurmak",
+    "exampleSentence": "What does this mean in terms of applying for financial aid?",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/college-admissions-searching-for-financial-support/4718354.html",
+    "ipa": "əˈplaɪ",
+    "synonyms": [
+      "request"
+    ],
+    "antonyms": [],
+    "topic": "education",
+    "level": "B1"
+  },
+  {
+    "id": "appointment",
+    "word": "appointment",
+    "partOfSpeech": "noun",
+    "definitionEn": "an arrangement to see someone, such as a doctor, at a particular time",
+    "definitionTr": "randevu",
+    "exampleSentence": "It is offering something new to its employees: cutting the cost of a doctor’s appointment to only $4.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/people-unsure-about-virtual-doctor-visits/4788594.html",
+    "ipa": "əˈpɔɪntmənt",
+    "synonyms": [
+      "meeting"
+    ],
+    "antonyms": [],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "attitude",
+    "word": "attitude",
+    "partOfSpeech": "noun",
+    "definitionEn": "the way you think and feel about something, which shows in how you behave",
+    "definitionTr": "tutum, tavır",
+    "exampleSentence": "That attitude may sound like a benefit to only the workers.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/health-and-lifestyle-fewer-hours-at-work-may-mean-happier-healthier-workers/3501011.html",
+    "ipa": "ˈætɪtjuːd",
+    "synonyms": [
+      "outlook",
+      "view"
+    ],
+    "antonyms": [],
+    "topic": "personality",
+    "level": "B1"
+  },
+  {
+    "id": "available",
+    "word": "available",
+    "partOfSpeech": "adjective",
+    "definitionEn": "able to be bought, used or got",
+    "definitionTr": "mevcut, bulunabilir, temin edilebilir",
+    "exampleSentence": "They are asking seniors, or people older than 65, to get a special, stronger flu shot if it is available where they live.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/doctors-say-get-a-flu-shot-this-season/6775954.html",
+    "ipa": "əˈveɪləbl",
+    "synonyms": [
+      "obtainable",
+      "on offer"
+    ],
+    "antonyms": [
+      "unavailable"
+    ],
+    "topic": "everyday",
+    "level": "B1"
+  },
+  {
+    "id": "benefit",
+    "word": "benefit",
+    "partOfSpeech": "verb",
+    "definitionEn": "to get help or an advantage from something",
+    "definitionTr": "yararlanmak, fayda görmek",
+    "exampleSentence": "Also, people seeking help for mental health issues can benefit from the privacy that telemedicine gives.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/people-unsure-about-virtual-doctor-visits/4788594.html",
+    "ipa": "ˈbenɪfɪt",
+    "synonyms": [
+      "gain",
+      "profit"
+    ],
+    "antonyms": [
+      "suffer"
+    ],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "budget",
+    "word": "budget",
+    "partOfSpeech": "noun",
+    "definitionEn": "the amount of money a person, company or government has to spend on something",
+    "definitionTr": "bütçe",
+    "exampleSentence": "Budget cuts have been happening.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/lets-learn-english-level-2-lesson1/3960391.html",
+    "ipa": "ˈbʌdʒɪt",
+    "synonyms": [],
+    "antonyms": [],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "career",
+    "word": "career",
+    "partOfSpeech": "noun",
+    "definitionEn": "the series of jobs you do in your working life, usually in one area of work",
+    "definitionTr": "kariyer, meslek hayatı",
+    "exampleSentence": "She says students need to be thoughtful about their career path, especially while they are still in school.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/study-suggests-many-college-graduates-are-underemployed/4543268.html",
+    "ipa": "kəˈrɪə",
+    "synonyms": [
+      "profession",
+      "occupation"
+    ],
+    "antonyms": [],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "challenge",
+    "word": "challenge",
+    "partOfSpeech": "noun",
+    "definitionEn": "something difficult that needs a lot of effort to deal with",
+    "definitionTr": "zorluk, güçlük",
+    "exampleSentence": "The economic challenges have played out in different ways at the local level.",
+    "sourceName": "PBS NewsHour (Associated Press)",
+    "sourceUrl": "https://www.pbs.org/newshour/politics/economy-remains-top-concern-for-voters-in-2025-election-ap-voter-poll-finds",
+    "ipa": "ˈtʃælɪndʒ",
+    "synonyms": [
+      "difficulty",
+      "problem"
+    ],
+    "antonyms": [],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "colleague",
+    "word": "colleague",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person you work with",
+    "definitionTr": "iş arkadaşı, meslektaş",
+    "exampleSentence": "She said when employees are asked what they miss most about office work, they say socializing and working with colleagues.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/some-companies-aim-to-redesign-offices-after-covid-19/5945850.html",
+    "ipa": "ˈkɒliːɡ",
+    "synonyms": [
+      "co-worker"
+    ],
+    "antonyms": [],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "contract",
+    "word": "contract",
+    "partOfSpeech": "adjective",
+    "definitionEn": "describing work that one company does for another company under a formal agreement",
+    "definitionTr": "sözleşmeli, fason (sözleşmeyle iş yapan)",
+    "exampleSentence": "The world's largest contract chipmaker reported a nearly 14 percent jump in third-quarter profits this year.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/costs-of-goods-services-increase-around-the-world/6270817.html",
+    "ipa": "ˈkɒntrækt",
+    "synonyms": [],
+    "antonyms": [],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "customer",
+    "word": "customer",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person or company that buys goods or services from a business",
+    "definitionTr": "müşteri",
+    "exampleSentence": "We got an unexpected reaction from customers.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/more-companies-want-employees-to-work-less/4704497.html",
+    "ipa": "ˈkʌstəmə",
+    "synonyms": [
+      "client",
+      "buyer"
+    ],
+    "antonyms": [
+      "seller"
+    ],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "deal",
+    "word": "deal",
+    "partOfSpeech": "noun",
+    "definitionEn": "an agreement, especially in business, that gives each side something",
+    "definitionTr": "anlaşma, iş anlaşması",
+    "exampleSentence": "She made a deal with a friend, and they both made a profit.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/the-cost-of-doing-business-words-and-their-stories/3673701.html",
+    "ipa": "diːl",
+    "synonyms": [
+      "agreement",
+      "bargain"
+    ],
+    "antonyms": [],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "demand",
+    "word": "demand",
+    "partOfSpeech": "noun",
+    "definitionEn": "the need or wish of people to buy or use something",
+    "definitionTr": "talep, istek",
+    "exampleSentence": "Increasing demand for semiconductors is good news for Taiwan’s TSMC.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/costs-of-goods-services-increase-around-the-world/6270817.html",
+    "ipa": "dɪˈmɑːnd",
+    "synonyms": [
+      "need",
+      "request"
+    ],
+    "antonyms": [
+      "supply"
+    ],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "earn",
+    "word": "earn",
+    "partOfSpeech": "verb",
+    "definitionEn": "to get money for the work that you do",
+    "definitionTr": "kazanmak (para)",
+    "exampleSentence": "One-third of people earning less than $50,000 a year said they will keep working.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/americans-retirement/3369099.html",
+    "ipa": "ɜːn",
+    "synonyms": [
+      "make",
+      "get"
+    ],
+    "antonyms": [
+      "spend",
+      "lose"
+    ],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "effective",
+    "word": "effective",
+    "partOfSpeech": "adjective",
+    "definitionEn": "working well and giving the result that you want",
+    "definitionTr": "etkili, etkin",
+    "exampleSentence": "But the agency said the shot can still be effective later in the year.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/doctors-say-get-a-flu-shot-this-season/6775954.html",
+    "ipa": "ɪˈfektɪv",
+    "synonyms": [
+      "successful",
+      "useful"
+    ],
+    "antonyms": [
+      "ineffective"
+    ],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "employ",
+    "word": "employ",
+    "partOfSpeech": "verb",
+    "definitionEn": "to give someone a job and pay them to work for you",
+    "definitionTr": "işe almak, istihdam etmek",
+    "exampleSentence": "They say they would rather employ older workers who work harder and are dependable.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/us-businesses-concerned-about-hiring-young-gen-z-workers-/7445914.html",
+    "ipa": "ɪmˈplɔɪ",
+    "synonyms": [
+      "hire",
+      "take on"
+    ],
+    "antonyms": [
+      "dismiss",
+      "fire"
+    ],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "expert",
+    "word": "expert",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who knows a lot about a subject or has a lot of skill in it",
+    "definitionTr": "uzman",
+    "exampleSentence": "Another expert points out that underemployment is also connected to how higher education operates in the modern world.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/study-suggests-many-college-graduates-are-underemployed/4543268.html",
+    "ipa": "ˈekspɜːt",
+    "synonyms": [
+      "specialist",
+      "professional"
+    ],
+    "antonyms": [
+      "beginner"
+    ],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "flexible",
+    "word": "flexible",
+    "partOfSpeech": "adjective",
+    "definitionEn": "able to change easily to suit new situations",
+    "definitionTr": "esnek",
+    "exampleSentence": "The Millennial workforce wants to work a more flexible schedule.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/health-and-lifestyle-fewer-hours-at-work-may-mean-happier-healthier-workers/3501011.html",
+    "ipa": "ˈfleksəbl",
+    "synonyms": [
+      "adaptable"
+    ],
+    "antonyms": [
+      "rigid",
+      "fixed"
+    ],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "goal",
+    "word": "goal",
+    "partOfSpeech": "noun",
+    "definitionEn": "something that you hope to achieve in the future",
+    "definitionTr": "hedef, amaç",
+    "exampleSentence": "Yet your goal remains important.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/ways-to-achieve-your-goals/4758976.html",
+    "ipa": "ɡəʊl",
+    "synonyms": [
+      "aim",
+      "target",
+      "objective"
+    ],
+    "antonyms": [],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "income",
+    "word": "income",
+    "partOfSpeech": "noun",
+    "definitionEn": "money that a person, family or country receives, for example from work",
+    "definitionTr": "gelir",
+    "exampleSentence": "Thirty-one have per person incomes of less than $1,315 a year.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/world-bank-difference-between-rich-poor-countries-is-growing/7571142.html",
+    "ipa": "ˈɪnkʌm",
+    "synonyms": [
+      "earnings",
+      "pay"
+    ],
+    "antonyms": [
+      "expenses"
+    ],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "industry",
+    "word": "industry",
+    "partOfSpeech": "noun",
+    "definitionEn": "all the companies that make a particular kind of product or give a particular service",
+    "definitionTr": "sektör, endüstri",
+    "exampleSentence": "He is a leader in the sign-making industry – a real big gun, if you know what I mean.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/the-cost-of-doing-business-words-and-their-stories/3673701.html",
+    "ipa": "ˈɪndəstri",
+    "synonyms": [
+      "business",
+      "sector"
+    ],
+    "antonyms": [],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "interview",
+    "word": "interview",
+    "partOfSpeech": "noun",
+    "definitionEn": "a formal meeting where someone asks you questions to see if you are right for a job",
+    "definitionTr": "mülakat, iş görüşmesi",
+    "exampleSentence": "One respondent gave an example of a Gen Z job seeker who refused to turn on their camera during a video interview.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/us-businesses-concerned-about-hiring-young-gen-z-workers-/7445914.html",
+    "ipa": "ˈɪntəvjuː",
+    "synonyms": [],
+    "antonyms": [],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "invest",
+    "word": "invest",
+    "partOfSpeech": "verb",
+    "definitionEn": "to put money, time or energy into something to get a good result later",
+    "definitionTr": "yatırım yapmak, (emek/zaman) harcamak",
+    "exampleSentence": "...less than the amount of money or energy invested.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/health-and-lifestyle-fewer-hours-at-work-may-mean-happier-healthier-workers/3501011.html",
+    "ipa": "ɪnˈvest",
+    "synonyms": [
+      "put in",
+      "spend"
+    ],
+    "antonyms": [
+      "waste"
+    ],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "negotiate",
+    "word": "negotiate",
+    "partOfSpeech": "verb",
+    "definitionEn": "to try to reach an agreement by discussing something with other people",
+    "definitionTr": "müzakere etmek, pazarlık yapmak",
+    "exampleSentence": "Our great financial team is in China trying to negotiate a level playing field on trade!",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/us-china-trade-talks-begin-no-breakthroughs-expected/4376291.html",
+    "ipa": "nɪˈɡəʊʃieɪt",
+    "synonyms": [
+      "bargain",
+      "discuss"
+    ],
+    "antonyms": [],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "policy",
+    "word": "policy",
+    "partOfSpeech": "noun",
+    "definitionEn": "a plan of action agreed by a government, company or organisation",
+    "definitionTr": "politika, ilke",
+    "exampleSentence": "Kose called for ambitious policies to increase investment.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/world-bank-difference-between-rich-poor-countries-is-growing/7571142.html",
+    "ipa": "ˈpɒləsi",
+    "synonyms": [
+      "plan",
+      "strategy"
+    ],
+    "antonyms": [],
+    "topic": "politics",
+    "level": "B1"
+  },
+  {
+    "id": "profit",
+    "word": "profit",
+    "partOfSpeech": "noun",
+    "definitionEn": "money that you make in business after paying all your costs",
+    "definitionTr": "kâr, kazanç",
+    "exampleSentence": "It did not make millions of dollars in profits.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/the-cost-of-doing-business-words-and-their-stories/3673701.html",
+    "ipa": "ˈprɒfɪt",
+    "synonyms": [
+      "gain",
+      "earnings"
+    ],
+    "antonyms": [
+      "loss"
+    ],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "provide",
+    "word": "provide",
+    "partOfSpeech": "verb",
+    "definitionEn": "to give someone something they need or want",
+    "definitionTr": "sağlamak, temin etmek",
+    "exampleSentence": "The company InSight Telepsychiatry provides virtual mental health services.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/people-unsure-about-virtual-doctor-visits/4788594.html",
+    "ipa": "prəˈvaɪd",
+    "synonyms": [
+      "supply",
+      "offer",
+      "give"
+    ],
+    "antonyms": [],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "recommend",
+    "word": "recommend",
+    "partOfSpeech": "verb",
+    "definitionEn": "to say that someone should do something because it is good or helpful",
+    "definitionTr": "tavsiye etmek, önermek",
+    "exampleSentence": "Flu shots are recommended in the U.S. for people starting at six months of age.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/doctors-say-get-a-flu-shot-this-season/6775954.html",
+    "ipa": "ˌrekəˈmend",
+    "synonyms": [
+      "advise",
+      "suggest"
+    ],
+    "antonyms": [],
+    "topic": "health",
+    "level": "B1"
+  },
+  {
+    "id": "reduce",
+    "word": "reduce",
+    "partOfSpeech": "verb",
+    "definitionEn": "to make something smaller in size, amount or number",
+    "definitionTr": "azaltmak, düşürmek",
+    "exampleSentence": "I had to use fewer supplies and reduce the number of workers.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/the-cost-of-doing-business-words-and-their-stories/3673701.html",
+    "ipa": "rɪˈdjuːs",
+    "synonyms": [
+      "cut",
+      "lower",
+      "decrease"
+    ],
+    "antonyms": [
+      "increase",
+      "raise"
+    ],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "refuse",
+    "word": "refuse",
+    "partOfSpeech": "verb",
+    "definitionEn": "to say or show that you will not do something",
+    "definitionTr": "reddetmek, kabul etmemek",
+    "exampleSentence": "One respondent gave an example of a Gen Z job seeker who refused to turn on their camera during a video interview.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/us-businesses-concerned-about-hiring-young-gen-z-workers-/7445914.html",
+    "ipa": "rɪˈfjuːz",
+    "synonyms": [
+      "decline",
+      "reject"
+    ],
+    "antonyms": [
+      "accept",
+      "agree"
+    ],
+    "topic": "communication",
+    "level": "B1"
+  },
+  {
+    "id": "require",
+    "word": "require",
+    "partOfSpeech": "verb",
+    "definitionEn": "to need something, or to make something necessary",
+    "definitionTr": "gerektirmek, ihtiyaç duymak",
+    "exampleSentence": "But Weise points out that, in general, many kinds of jobs require little to no formal education.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/study-suggests-many-college-graduates-are-underemployed/4543268.html",
+    "ipa": "rɪˈkwaɪə",
+    "synonyms": [
+      "need",
+      "demand"
+    ],
+    "antonyms": [],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "responsible",
+    "word": "responsible",
+    "partOfSpeech": "adjective",
+    "definitionEn": "having the job or duty of dealing with something or someone",
+    "definitionTr": "sorumlu",
+    "exampleSentence": "In a way, both the students and the schools are responsible for solving this problem, Weise argues.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/study-suggests-many-college-graduates-are-underemployed/4543268.html",
+    "ipa": "rɪˈspɒnsəbl",
+    "synonyms": [
+      "accountable",
+      "in charge"
+    ],
+    "antonyms": [
+      "irresponsible"
+    ],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "retire",
+    "word": "retire",
+    "partOfSpeech": "verb",
+    "definitionEn": "to stop working, usually because you have reached a certain age",
+    "definitionTr": "emekli olmak",
+    "exampleSentence": "More Americans expect to work past their 65th birthdays and never retire, says a recent study.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/americans-retirement/3369099.html",
+    "ipa": "rɪˈtaɪə",
+    "synonyms": [
+      "stop working"
+    ],
+    "antonyms": [],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "salary",
+    "word": "salary",
+    "partOfSpeech": "noun",
+    "definitionEn": "a fixed amount of money that you are paid for your job, usually every month",
+    "definitionTr": "maaş",
+    "exampleSentence": "...paying higher salaries and permitting older workers to work from home.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/us-businesses-concerned-about-hiring-young-gen-z-workers-/7445914.html",
+    "ipa": "ˈsæləri",
+    "synonyms": [
+      "pay",
+      "wage",
+      "earnings"
+    ],
+    "antonyms": [],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "skill",
+    "word": "skill",
+    "partOfSpeech": "noun",
+    "definitionEn": "the ability to do something well, usually because you have learned and practised it",
+    "definitionTr": "beceri, yetenek",
+    "exampleSentence": "Perhaps you want to save money, lose weight or learn a new skill.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/ways-to-achieve-your-goals/4758976.html",
+    "ipa": "skɪl",
+    "synonyms": [
+      "ability",
+      "talent"
+    ],
+    "antonyms": [],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "staff",
+    "word": "staff",
+    "partOfSpeech": "noun",
+    "definitionEn": "the people who work for a company or organisation",
+    "definitionTr": "personel, çalışanlar",
+    "exampleSentence": "Companies that have already tried it say it’s better for productivity and staff well-being.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/more-companies-want-employees-to-work-less/4704497.html",
+    "ipa": "stɑːf",
+    "synonyms": [
+      "employees",
+      "workers",
+      "personnel"
+    ],
+    "antonyms": [],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "supply",
+    "word": "supply",
+    "partOfSpeech": "noun",
+    "definitionEn": "the act of providing goods, or an amount of something available to use",
+    "definitionTr": "tedarik, arz",
+    "exampleSentence": "It also warned that supply chain problems in the automobile industry could last until the first half of 2022.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/costs-of-goods-services-increase-around-the-world/6270817.html",
+    "ipa": "səˈplaɪ",
+    "synonyms": [
+      "provision",
+      "stock"
+    ],
+    "antonyms": [
+      "demand"
+    ],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "support",
+    "word": "support",
+    "partOfSpeech": "noun",
+    "definitionEn": "help or encouragement that you give to someone or something",
+    "definitionTr": "destek, yardım",
+    "exampleSentence": "The hiring professionals suggest that schools should give more support to experience gained through internships.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/good-job-market-for-new-graduates/3482135.html",
+    "ipa": "səˈpɔːt",
+    "synonyms": [
+      "help",
+      "assistance",
+      "backing"
+    ],
+    "antonyms": [
+      "opposition"
+    ],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "target",
+    "word": "target",
+    "partOfSpeech": "verb",
+    "definitionEn": "to aim something, such as a product or message, at a particular group of people",
+    "definitionTr": "hedeflemek, hedef almak",
+    "exampleSentence": "So it's really important any client and/or agency understands the various markets that they are targeting...",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/african-advertising-agencies-cashing-in/2727427.html",
+    "ipa": "ˈtɑːɡɪt",
+    "synonyms": [
+      "aim at",
+      "focus on"
+    ],
+    "antonyms": [],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "task",
+    "word": "task",
+    "partOfSpeech": "noun",
+    "definitionEn": "a piece of work that you have to do",
+    "definitionTr": "görev, iş",
+    "exampleSentence": "And they should be taught how to prioritize the most important tasks.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/us-businesses-concerned-about-hiring-young-gen-z-workers-/7445914.html",
+    "ipa": "tɑːsk",
+    "synonyms": [
+      "job",
+      "duty",
+      "assignment"
+    ],
+    "antonyms": [],
+    "topic": "work",
+    "level": "B1"
+  },
+  {
+    "id": "trade",
+    "word": "trade",
+    "partOfSpeech": "noun",
+    "definitionEn": "the buying and selling of goods and services, especially between countries",
+    "definitionTr": "ticaret",
+    "exampleSentence": "Trump also wants to reduce the large U.S. trade deficit with China.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/us-china-trade-talks-begin-no-breakthroughs-expected/4376291.html",
+    "ipa": "treɪd",
+    "synonyms": [
+      "commerce",
+      "business"
+    ],
+    "antonyms": [],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "wage",
+    "word": "wage",
+    "partOfSpeech": "noun",
+    "definitionEn": "an amount of money that you are paid for work, usually every hour or week",
+    "definitionTr": "ücret, maaş (saatlik/haftalık)",
+    "exampleSentence": "The law requires US businesses to pay women and men the same wage for equal work.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/equal-pay-day/2720230.html",
+    "ipa": "weɪdʒ",
+    "synonyms": [
+      "pay",
+      "salary",
+      "earnings"
+    ],
+    "antonyms": [],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "advertise",
+    "word": "advertise",
+    "partOfSpeech": "verb",
+    "definitionEn": "to tell people about a product or service to make them buy or use it",
+    "definitionTr": "reklam yapmak, reklamını yapmak",
+    "exampleSentence": "They are working together to attract international businesses that want to advertise products or services in Africa.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/african-advertising-agencies-cashing-in/2727427.html",
+    "ipa": "ˈædvətaɪz",
+    "synonyms": [
+      "promote",
+      "publicise"
+    ],
+    "antonyms": [],
+    "topic": "media",
+    "level": "B1"
+  },
+  {
+    "id": "agreement",
+    "word": "agreement",
+    "partOfSpeech": "noun",
+    "definitionEn": "an arrangement or promise between two or more people, groups or countries",
+    "definitionTr": "anlaşma, uzlaşma",
+    "exampleSentence": "But she said the negotiations should be based on equality and respect, to provide a “win-win” agreement for both sides.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/us-china-trade-talks-begin-no-breakthroughs-expected/4376291.html",
+    "ipa": "əˈɡriːmənt",
+    "synonyms": [
+      "deal",
+      "arrangement"
+    ],
+    "antonyms": [
+      "disagreement"
+    ],
+    "topic": "politics",
+    "level": "B1"
+  },
+  {
+    "id": "announce",
+    "word": "announce",
+    "partOfSpeech": "verb",
+    "definitionEn": "to tell people officially and publicly about something",
+    "definitionTr": "duyurmak, ilan etmek",
+    "exampleSentence": "China also announced it would drop rules requiring foreign automakers to share factory ownership...",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/us-china-trade-talks-begin-no-breakthroughs-expected/4376291.html",
+    "ipa": "əˈnaʊns",
+    "synonyms": [
+      "declare",
+      "state"
+    ],
+    "antonyms": [],
+    "topic": "communication",
+    "level": "B1"
+  },
+  {
+    "id": "approve",
+    "word": "approve",
+    "partOfSpeech": "verb",
+    "definitionEn": "to officially agree to a plan, law or request",
+    "definitionTr": "onaylamak",
+    "exampleSentence": "First approved in April 2024 by a parliament dominated by the governing Union pour le Republic (UNIR) party...",
+    "sourceName": "Al Jazeera",
+    "sourceUrl": "https://www.aljazeera.com/news/2025/7/17/togo-votes-in-local-elections-amid-outburst-of-public-anger-what-to-know",
+    "ipa": "əˈpruːv",
+    "synonyms": [
+      "accept",
+      "pass",
+      "authorise"
+    ],
+    "antonyms": [
+      "reject"
+    ],
+    "topic": "politics",
+    "level": "B1"
+  },
+  {
+    "id": "argue",
+    "word": "argue",
+    "partOfSpeech": "verb",
+    "definitionEn": "to give reasons why you think something is true or right",
+    "definitionTr": "savunmak, öne sürmek",
+    "exampleSentence": "These experts also argue that the Constitution clearly states no person is above the law.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/can-a-us-president-be-charged-with-a-crime/3975646.html",
+    "ipa": "ˈɑːɡjuː",
+    "synonyms": [
+      "claim",
+      "maintain"
+    ],
+    "antonyms": [],
+    "topic": "thinking",
+    "level": "B1"
+  },
+  {
+    "id": "authority",
+    "word": "authority",
+    "partOfSpeech": "noun",
+    "definitionEn": "(the authorities) the people or organisations that have official power to control something",
+    "definitionTr": "yetkililer, makamlar",
+    "exampleSentence": "Instead, the central authorities designated special administrators who critics say served the government’s interests.",
+    "sourceName": "Al Jazeera",
+    "sourceUrl": "https://www.aljazeera.com/news/2025/7/17/togo-votes-in-local-elections-amid-outburst-of-public-anger-what-to-know",
+    "ipa": "ɔːˈθɒrəti",
+    "synonyms": [
+      "officials",
+      "government"
+    ],
+    "antonyms": [],
+    "topic": "politics",
+    "level": "B1"
+  },
+  {
+    "id": "average",
+    "word": "average",
+    "partOfSpeech": "noun",
+    "definitionEn": "the usual or normal amount, found by adding numbers together and dividing by how many there are",
+    "definitionTr": "ortalama",
+    "exampleSentence": "They say they are working an average of 31 hours per week.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/americans-retirement/3369099.html",
+    "ipa": "ˈævərɪdʒ",
+    "synonyms": [
+      "mean",
+      "norm"
+    ],
+    "antonyms": [],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "campaign",
+    "word": "campaign",
+    "partOfSpeech": "noun",
+    "definitionEn": "a planned series of activities to achieve a goal, such as selling a product or winning an election",
+    "definitionTr": "kampanya",
+    "exampleSentence": "He says poorly informed advertising campaigns can be costly.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/african-advertising-agencies-cashing-in/2727427.html",
+    "ipa": "kæmˈpeɪn",
+    "synonyms": [
+      "drive",
+      "effort"
+    ],
+    "antonyms": [],
+    "topic": "media",
+    "level": "B1"
+  },
+  {
+    "id": "citizen",
+    "word": "citizen",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person who lives in a town or country and has rights there",
+    "definitionTr": "vatandaş, yurttaş",
+    "exampleSentence": "Leading candidate Hillary Clinton has been holding small, private events to meet with citizens and donors.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/voters-influenced-by-flashy-debates/2971288.html",
+    "ipa": "ˈsɪtɪzn",
+    "synonyms": [
+      "resident",
+      "national"
+    ],
+    "antonyms": [
+      "foreigner"
+    ],
+    "topic": "society",
+    "level": "B1"
+  },
+  {
+    "id": "community",
+    "word": "community",
+    "partOfSpeech": "noun",
+    "definitionEn": "all the people who live in one area or share the same interests",
+    "definitionTr": "topluluk, toplum",
+    "exampleSentence": "Kose also called for financial support from the world community to lower the risk of limited economic growth.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/world-bank-difference-between-rich-poor-countries-is-growing/7571142.html",
+    "ipa": "kəˈmjuːnəti",
+    "synonyms": [
+      "society",
+      "public"
+    ],
+    "antonyms": [],
+    "topic": "society",
+    "level": "B1"
+  },
+  {
+    "id": "crime",
+    "word": "crime",
+    "partOfSpeech": "noun",
+    "definitionEn": "an illegal act that can be punished by law",
+    "definitionTr": "suç",
+    "exampleSentence": "It is a constitutional question without a clear answer: Can a sitting American president be charged with a crime?",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/can-a-us-president-be-charged-with-a-crime/3975646.html",
+    "ipa": "kraɪm",
+    "synonyms": [
+      "offence",
+      "illegal act"
+    ],
+    "antonyms": [],
+    "topic": "society",
+    "level": "B1"
+  },
+  {
+    "id": "debate",
+    "word": "debate",
+    "partOfSpeech": "noun",
+    "definitionEn": "a formal discussion where people with different opinions speak about a subject",
+    "definitionTr": "tartışma, münazara",
+    "exampleSentence": "The Republican party has held two televised debates that were watched by millions of people.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/voters-influenced-by-flashy-debates/2971288.html",
+    "ipa": "dɪˈbeɪt",
+    "synonyms": [
+      "discussion",
+      "argument"
+    ],
+    "antonyms": [],
+    "topic": "politics",
+    "level": "B1"
+  },
+  {
+    "id": "democracy",
+    "word": "democracy",
+    "partOfSpeech": "noun",
+    "definitionEn": "a system of government in which people choose their leaders by voting",
+    "definitionTr": "demokrasi",
+    "exampleSentence": "This is opposite of what Hong Kong's top official has suggested -- that democracy would be bad for the economy.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/wide-gap-between-rich-and-poor-an-issue-in-hong-kong-protests/2494053.html",
+    "ipa": "dɪˈmɒkrəsi",
+    "synonyms": [],
+    "antonyms": [
+      "dictatorship"
+    ],
+    "topic": "politics",
+    "level": "B1"
+  },
+  {
+    "id": "elect",
+    "word": "elect",
+    "partOfSpeech": "verb",
+    "definitionEn": "to choose someone for an official job by voting",
+    "definitionTr": "seçmek (oyla)",
+    "exampleSentence": "Pro-democracy supporter Jenny Lau says a democratically elected government would do more to address the wealth gap.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/wide-gap-between-rich-and-poor-an-issue-in-hong-kong-protests/2494053.html",
+    "ipa": "ɪˈlekt",
+    "synonyms": [
+      "vote for",
+      "choose"
+    ],
+    "antonyms": [],
+    "topic": "politics",
+    "level": "B1"
+  },
+  {
+    "id": "equal",
+    "word": "equal",
+    "partOfSpeech": "adjective",
+    "definitionEn": "the same in size, amount, value or level",
+    "definitionTr": "eşit",
+    "exampleSentence": "Profits were equal to expenses.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/the-cost-of-doing-business-words-and-their-stories/3673701.html",
+    "ipa": "ˈiːkwəl",
+    "synonyms": [
+      "the same",
+      "equivalent"
+    ],
+    "antonyms": [
+      "unequal",
+      "different"
+    ],
+    "topic": "society",
+    "level": "B1"
+  },
+  {
+    "id": "government",
+    "word": "government",
+    "partOfSpeech": "noun",
+    "definitionEn": "the group of people who officially control a country",
+    "definitionTr": "hükümet, devlet",
+    "exampleSentence": "However, private and government creditors have been less willing to loan these countries money.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/world-bank-difference-between-rich-poor-countries-is-growing/7571142.html",
+    "ipa": "ˈɡʌvənmənt",
+    "synonyms": [
+      "administration",
+      "state"
+    ],
+    "antonyms": [],
+    "topic": "politics",
+    "level": "B1"
+  },
+  {
+    "id": "lawyer",
+    "word": "lawyer",
+    "partOfSpeech": "noun",
+    "definitionEn": "a person whose job is to give advice about the law and speak for people in court",
+    "definitionTr": "avukat",
+    "exampleSentence": "...President Trump had asked his lawyers about such a possibility, although his lawyer denied the newspaper story.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/can-a-us-president-be-charged-with-a-crime/3975646.html",
+    "ipa": "ˈlɔːjə",
+    "synonyms": [
+      "attorney",
+      "solicitor"
+    ],
+    "antonyms": [],
+    "topic": "society",
+    "level": "B1"
+  },
+  {
+    "id": "majority",
+    "word": "majority",
+    "partOfSpeech": "noun",
+    "definitionEn": "more than half of a group of people or things",
+    "definitionTr": "çoğunluk",
+    "exampleSentence": "But Smith stresses that the majority of well-paying jobs in the future will require some kind of degree.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/study-suggests-many-college-graduates-are-underemployed/4543268.html",
+    "ipa": "məˈdʒɒrəti",
+    "synonyms": [
+      "most",
+      "bulk"
+    ],
+    "antonyms": [
+      "minority"
+    ],
+    "topic": "society",
+    "level": "B1"
+  },
+  {
+    "id": "protest",
+    "word": "protest",
+    "partOfSpeech": "noun",
+    "definitionEn": "a public event where people show that they strongly disagree with something",
+    "definitionTr": "protesto, gösteri",
+    "exampleSentence": "The pro-democracy protests in Hong Kong are mainly about the right to vote...",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/wide-gap-between-rich-and-poor-an-issue-in-hong-kong-protests/2494053.html",
+    "ipa": "ˈprəʊtest",
+    "synonyms": [
+      "demonstration",
+      "rally"
+    ],
+    "antonyms": [],
+    "topic": "politics",
+    "level": "B1"
+  },
+  {
+    "id": "rights",
+    "word": "rights",
+    "partOfSpeech": "noun",
+    "definitionEn": "the things that people are allowed to have or do by law or morally",
+    "definitionTr": "haklar",
+    "exampleSentence": "The pro-democracy protesters have been demanding voting rights without interference from China.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/wide-gap-between-rich-and-poor-an-issue-in-hong-kong-protests/2494053.html",
+    "ipa": "raɪts",
+    "synonyms": [
+      "freedoms"
+    ],
+    "antonyms": [],
+    "topic": "society",
+    "level": "B1"
+  },
+  {
+    "id": "vote",
+    "word": "vote",
+    "partOfSpeech": "verb",
+    "definitionEn": "to show your choice officially, for example in an election",
+    "definitionTr": "oy vermek",
+    "exampleSentence": "How much do those personalities impact what Americans think and how they vote?",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/voters-influenced-by-flashy-debates/2971288.html",
+    "ipa": "vəʊt",
+    "synonyms": [
+      "elect",
+      "choose"
+    ],
+    "antonyms": [],
+    "topic": "politics",
+    "level": "B1"
+  },
+  {
+    "id": "wealth",
+    "word": "wealth",
+    "partOfSpeech": "noun",
+    "definitionEn": "a large amount of money or valuable things",
+    "definitionTr": "zenginlik, servet",
+    "exampleSentence": "At the same time, it has also created one of the world's biggest wealth gaps between the rich and the poor.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/a/wide-gap-between-rich-and-poor-an-issue-in-hong-kong-protests/2494053.html",
+    "ipa": "welθ",
+    "synonyms": [
+      "riches",
+      "fortune"
+    ],
+    "antonyms": [
+      "poverty"
+    ],
+    "topic": "money",
+    "level": "B1"
+  },
+  {
+    "id": "poverty",
+    "word": "poverty",
+    "partOfSpeech": "noun",
+    "definitionEn": "the state of being very poor",
+    "definitionTr": "yoksulluk, fakirlik",
+    "exampleSentence": "He said they were able to deal with poverty and raise living standards.",
+    "sourceName": "VOA Learning English",
+    "sourceUrl": "https://learningenglish.voanews.com/amp/world-bank-difference-between-rich-poor-countries-is-growing/7571142.html",
+    "ipa": "ˈpɒvəti",
+    "synonyms": [
+      "need",
+      "hardship"
+    ],
+    "antonyms": [
+      "wealth"
+    ],
+    "topic": "society",
+    "level": "B1"
+  }
+]
